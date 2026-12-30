@@ -54,7 +54,8 @@ footer { margin-top: 60px; border-top: 1px solid #ddd; padding-top: 14px;
                   padding: 4px 11px; cursor: pointer; }
 .toolbar button.on { background: #111; color: #fff; border-color: #111; }
 .toolbar .spacer { flex: 1; }
-.actions { display: flex; gap: 8px; margin-top: 10px; }
+#unsaved { flex-basis: 100%; }
+.actions { display: flex; gap: 8px; margin: 10px 0; }
 .actions button { font: 11px Arial, Helvetica, sans-serif; text-transform: uppercase;
                   letter-spacing: 1px; background: #fff; color: #111; border: 1px solid #111;
                   padding: 3px 10px; cursor: pointer; }
@@ -100,7 +101,7 @@ section.item { scroll-margin-top: 14px; }
   <h1>The Lost House</h1>
   <p class="sub">Register of antique replacements sought for a neoclassical home lost to fire</p>
 </header>
-<p class="summary">21 items sought &nbsp;·&nbsp; 135 listings on file &nbsp;·&nbsp; updated 29 Dec 2026, 21:30 &nbsp;·&nbsp; <a href="search.html">latest search results</a></p>
+<p class="summary">21 items sought &nbsp;·&nbsp; 135 listings on file &nbsp;·&nbsp; updated 30 Dec 2026, 10:07 &nbsp;·&nbsp; <a href="search.html">latest search results</a></p>
 <div class="toolbar">
   <span class="lbl">Sort:</span>
   <button type="button" data-sort="relevant">Most relevant</button>
@@ -108,6 +109,7 @@ section.item { scroll-margin-top: 14px; }
   <button type="button" data-sort="liked">Liked first</button>
   <span class="spacer"></span>
   <button type="button" id="toggle-hidden">Show removed (<span id="hidden-count">0</span>)</button>
+  <span id="unsaved" hidden>Your last like is not saved yet; trying again</span>
 </div>
 
 <section class="item" id="sect-stavros-neonakis-pieces">
@@ -115,7 +117,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">Greek neoclassical / ancient Greek revival &nbsp;·&nbsp; 1970s-2000s &nbsp;·&nbsp; any &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">Any furniture by Stavros Neonakis of Athens (klismos chairs, klismos stools, diphros stools, tripod tables, bronze fixtures). Maker labels may read &quot;ΣΤΑΥΡΟΣ ΝΕΟΝΑΚΗΣ&quot; or &quot;Neonakis Athens&quot;.</p>
 
-  <article class="card" data-key="https://www.car.gr/xyma/view/54455995-trapezaria-neonaki-dekaetias-1980-masif-ksylo-stroggylo-trapezi-me-2-epektaseis-kai-6-karekles" data-rel="1" data-found="1786893000" data-listed="1783461600">
+  <article class="card" data-key="https://www.car.gr/xyma/view/54455995-trapezaria-neonaki-dekaetias-1980-masif-ksylo-stroggylo-trapezi-me-2-epektaseis-kai-6-karekles" data-like="https://www.car.gr/xyma/view/54455995-trapezaria-neonaki-dekaetias-1980-masif-ksylo-stroggylo-trapezi-me-2-epektaseis-kai-6-karekles" data-rel="1" data-found="1786893000" data-listed="1783461600">
     <div class="photo"><img src="images/a54d57969eca.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.car.gr/xyma/view/54455995-trapezaria-neonaki-dekaetias-1980-masif-ksylo-stroggylo-trapezi-me-2-epektaseis-kai-6-karekles" target="_blank" rel="noopener">Τραπεζαρία Νεονάκη 1985 — μασίφ ελληνική καρυδιά, στρογγυλό τραπέζι με 2 επεκτάσεις και 6 σκαλιστές καρέκλες</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -133,7 +135,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/oj8z864/vivliothiki-stavros-neonakis-collection-san-kenourgio-210x200-ek.html" data-rel="1" data-found="1786893000" data-listed="1784239200">
+  <article class="card" data-key="https://vendora.gr/items/oj8z864/vivliothiki-stavros-neonakis-collection-san-kenourgio-210x200-ek.html" data-like="https://vendora.gr/items/oj8z864/vivliothiki-stavros-neonakis-collection-san-kenourgio-210x200-ek.html" data-rel="1" data-found="1786893000" data-listed="1784239200">
     <div class="photo"><img src="images/5456229a2a4e.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/oj8z864/vivliothiki-stavros-neonakis-collection-san-kenourgio-210x200-ek.html" target="_blank" rel="noopener">Βιβλιοθήκη Stavros Neonakis Collection, 210 × 200 cm — σαν καινούργιο</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -151,7 +153,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/0yo57yw/grafio-trapezi-konsola-me-dio-sirtaria-san-kenourgio-chiropiito-1980.html" data-rel="4" data-found="1786893000" data-listed="1784239200">
+  <article class="card" data-key="https://vendora.gr/items/0yo57yw/grafio-trapezi-konsola-me-dio-sirtaria-san-kenourgio-chiropiito-1980.html" data-like="https://vendora.gr/items/0yo57yw/grafio-trapezi-konsola-me-dio-sirtaria-san-kenourgio-chiropiito-1980.html" data-rel="4" data-found="1786893000" data-listed="1784239200">
     <div class="photo"><img src="images/ad27d28fef14.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/0yo57yw/grafio-trapezi-konsola-me-dio-sirtaria-san-kenourgio-chiropiito-1980.html" target="_blank" rel="noopener">Γραφείο/τραπέζι/κονσόλα με δύο συρτάρια, χειροποίητο 1980s, επιπλοποιός Νεονάκης</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -174,7 +176,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">Greek classical / neoclassical, carved solid walnut &nbsp;·&nbsp; 1950s-1980s &nbsp;·&nbsp; any &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">Pieces matching the Neonakis era and style when no attributed piece is available: Saridis of Athens (T.H. Robsjohn-Gibbings designs), and quality unattributed handmade carved walnut dining sets and case furniture from Greek workshops.</p>
 
-  <article class="card" data-key="https://vendora.gr/items/jpxq9zg/chiropiitos-skalistos-mpoufes-apo-masif-karidia-dekaeties-1950-1970.html" data-rel="3" data-found="1794839100" data-listed="1793574000">
+  <article class="card" data-key="https://vendora.gr/items/jpxq9zg/chiropiitos-skalistos-mpoufes-apo-masif-karidia-dekaeties-1950-1970.html" data-like="https://vendora.gr/items/jpxq9zg/chiropiitos-skalistos-mpoufes-apo-masif-karidia-dekaeties-1950-1970.html" data-rel="3" data-found="1794839100" data-listed="1793574000">
     <div class="photo"><img src="images/7fbc5436102f.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/jpxq9zg/chiropiitos-skalistos-mpoufes-apo-masif-karidia-dekaeties-1950-1970.html" target="_blank" rel="noopener">Χειροποίητος σκαλιστός μπουφές από μασίφ καρυδιά, 1950-1970</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -192,7 +194,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/stools/early-th-robsjohn-gibbings-klismos-stool-saridis-athens/id-f_47294722/" data-rel="3" data-found="1787004000" data-listed="0">
+  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/stools/early-th-robsjohn-gibbings-klismos-stool-saridis-athens/id-f_47294722/" data-like="https://www.1stdibs.com/furniture/seating/stools/early-th-robsjohn-gibbings-klismos-stool-saridis-athens/id-f_47294722/" data-rel="3" data-found="1787004000" data-listed="0">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://www.1stdibs.com/furniture/seating/stools/early-th-robsjohn-gibbings-klismos-stool-saridis-athens/id-f_47294722/" target="_blank" rel="noopener">Early T.H. Robsjohn-Gibbings klismos stool for Saridis, c. 1961</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -209,7 +211,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.chairish.com/product/21390542/" data-rel="3" data-found="1787004000" data-listed="0">
+  <article class="card" data-key="https://www.chairish.com/product/21390542/" data-like="https://www.chairish.com/product/21390542/" data-rel="3" data-found="1787004000" data-listed="0">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://www.chairish.com/product/21390542/" target="_blank" rel="noopener">T.H. Robsjohn-Gibbings Diphros Okladias folding stool No. 24, Saridis production</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -226,7 +228,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://tftmmelrose.com/product/klismos-chair-designed-t-h-robsjohn-gibbings-1961-saridis-athens/" data-rel="1" data-found="1787004000" data-listed="0">
+  <article class="card" data-key="https://tftmmelrose.com/product/klismos-chair-designed-t-h-robsjohn-gibbings-1961-saridis-athens/" data-like="https://tftmmelrose.com/product/klismos-chair-designed-t-h-robsjohn-gibbings-1961-saridis-athens/" data-rel="1" data-found="1787004000" data-listed="0">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://tftmmelrose.com/product/klismos-chair-designed-t-h-robsjohn-gibbings-1961-saridis-athens/" target="_blank" rel="noopener">Klismos chair, 1961 first production, Saridis of Athens — original with tag</a><span class="tag rejected">Rejected</span><span class="tag mine" hidden></span></h3>
@@ -243,7 +245,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.car.gr/xyma/view/342242309-saridis-4-karekles-trapezarias" data-rel="4" data-found="1787004000" data-listed="1786572000">
+  <article class="card" data-key="https://www.car.gr/xyma/view/342242309-saridis-4-karekles-trapezarias" data-like="https://www.car.gr/xyma/view/342242309-saridis-4-karekles-trapezarias" data-rel="4" data-found="1787004000" data-listed="1786572000">
     <div class="photo"><img src="images/bcbc4344eba9.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.car.gr/xyma/view/342242309-saridis-4-karekles-trapezarias" target="_blank" rel="noopener">ΣΑΡΙΔΗΣ — 4 καρέκλες τραπεζαρίας 1950-1960, υπογραφή γνησιότητας, κρεμ σενίλ</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -261,7 +263,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.xe.gr/epipla/karekles-salonioy-trapezarias|ad-844322559.html" data-rel="3" data-found="1787004000" data-listed="1786572000">
+  <article class="card" data-key="https://www.xe.gr/epipla/karekles-salonioy-trapezarias|ad-844322559.html" data-like="https://www.xe.gr/epipla/karekles-salonioy-trapezarias|ad-844322559.html" data-rel="3" data-found="1787004000" data-listed="1786572000">
     <div class="photo"><img src="images/8c64b1d261c5.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.xe.gr/epipla/karekles-salonioy-trapezarias|ad-844322559.html" target="_blank" rel="noopener">4 καρέκλες Σαρίδη, κατασκευή 1961 — προς ανακαίνιση</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -279,7 +281,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/chairs/early-th-robsjohn-gibbings-klismos-chair-saridis-athens/id-f_1112538/" data-rel="1" data-found="1786894800" data-listed="1396821600">
+  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/chairs/early-th-robsjohn-gibbings-klismos-chair-saridis-athens/id-f_1112538/" data-like="https://www.1stdibs.com/furniture/seating/chairs/early-th-robsjohn-gibbings-klismos-chair-saridis-athens/id-f_1112538/" data-rel="1" data-found="1786894800" data-listed="1396821600">
     <div class="photo"><img src="images/908fdfcf0b17.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.1stdibs.com/furniture/seating/chairs/early-th-robsjohn-gibbings-klismos-chair-saridis-athens/id-f_1112538/" target="_blank" rel="noopener">Early T.H. Robsjohn-Gibbings klismos chair for Saridis of Athens, c. 1960 — walnut &amp; leather</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -297,7 +299,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/dining-room-chairs/th-robsjohn-gibbings-saridis-klismos-chairs-walnut-leather-thongs/id-f_25702382" data-rel="1" data-found="1786894800" data-listed="1634248800">
+  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/dining-room-chairs/th-robsjohn-gibbings-saridis-klismos-chairs-walnut-leather-thongs/id-f_25702382" data-like="https://www.1stdibs.com/furniture/seating/dining-room-chairs/th-robsjohn-gibbings-saridis-klismos-chairs-walnut-leather-thongs/id-f_25702382" data-rel="1" data-found="1786894800" data-listed="1634248800">
     <div class="photo"><img src="images/d20a66a99de7.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.1stdibs.com/furniture/seating/dining-room-chairs/th-robsjohn-gibbings-saridis-klismos-chairs-walnut-leather-thongs/id-f_25702382" target="_blank" rel="noopener">T.H. Robsjohn-Gibbings for Saridis klismos chairs, walnut &amp; leather thongs, c. 1960s</a><span class="tag rejected">Rejected</span><span class="tag mine" hidden></span></h3>
@@ -314,7 +316,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/0m995k/chiropiiti-skalisti-trapezaria-karidias-san-kenourgia-me-6-karekles-ke-gialini-epifania.html" data-rel="3" data-found="1786894800" data-listed="1784239200">
+  <article class="card" data-key="https://vendora.gr/items/0m995k/chiropiiti-skalisti-trapezaria-karidias-san-kenourgia-me-6-karekles-ke-gialini-epifania.html" data-like="https://vendora.gr/items/0m995k/chiropiiti-skalisti-trapezaria-karidias-san-kenourgia-me-6-karekles-ke-gialini-epifania.html" data-rel="3" data-found="1786894800" data-listed="1784239200">
     <div class="photo"><img src="images/0670d1beb125.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/0m995k/chiropiiti-skalisti-trapezaria-karidias-san-kenourgia-me-6-karekles-ke-gialini-epifania.html" target="_blank" rel="noopener">Χειροποίητη σκαλιστή τραπεζαρία καρυδιάς με 6 καρέκλες και γυάλινη επιφάνεια — σαν καινούργια</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -332,7 +334,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/3nmdpk5/trapezaria-metachirismeni-elliniki-karidia-1958-me-exi-karekles-ke-skalisma.html" data-rel="1" data-found="1786894800" data-listed="1784239200">
+  <article class="card" data-key="https://vendora.gr/items/3nmdpk5/trapezaria-metachirismeni-elliniki-karidia-1958-me-exi-karekles-ke-skalisma.html" data-like="https://vendora.gr/items/3nmdpk5/trapezaria-metachirismeni-elliniki-karidia-1958-me-exi-karekles-ke-skalisma.html" data-rel="1" data-found="1786894800" data-listed="1784239200">
     <div class="photo"><img src="images/7bb1c141d3fa.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/3nmdpk5/trapezaria-metachirismeni-elliniki-karidia-1958-me-exi-karekles-ke-skalisma.html" target="_blank" rel="noopener">Τραπεζαρία ελληνική καρυδιά 1958, έξι καρέκλες, σκάλισμα, πόδια-νύχια αετού</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -355,7 +357,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">Greek classical, klismos / gondola back, after ancient Greek prototypes &nbsp;·&nbsp; 1980s-1990s, made by Stavros Neonakis, Athens (per owner) &nbsp;·&nbsp; living room &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">Side chairs with sabre legs, rounded scroll/gondola backs and pale cream seats, as seen throughout the living room in the magazine photos. At least 3-4 visible.</p>
 
-  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/chairs/early-matching-pair-th-robsjohn-gibbings-klismos-chairs-saridis-athens/id-f_47950852/" data-rel="4" data-found="1787004000" data-listed="0">
+  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/chairs/early-matching-pair-th-robsjohn-gibbings-klismos-chairs-saridis-athens/id-f_47950852/" data-like="https://www.1stdibs.com/furniture/seating/chairs/early-matching-pair-th-robsjohn-gibbings-klismos-chairs-saridis-athens/id-f_47950852/" data-rel="4" data-found="1787004000" data-listed="0">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://www.1stdibs.com/furniture/seating/chairs/early-matching-pair-th-robsjohn-gibbings-klismos-chairs-saridis-athens/id-f_47950852/" target="_blank" rel="noopener">Early matching pair, T.H. Robsjohn-Gibbings klismos chairs for Saridis of Athens</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -372,7 +374,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.chairish.com/product/1931835/" data-rel="4" data-found="1787004000" data-listed="0">
+  <article class="card" data-key="https://www.chairish.com/product/1931835/" data-like="https://www.chairish.com/product/1931835/" data-rel="4" data-found="1787004000" data-listed="0">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://www.chairish.com/product/1931835/" target="_blank" rel="noopener">Saridis of Athens walnut &amp; leather klismos chairs, pair, 1960s — brass Saridis label</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -389,7 +391,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/chairs/id-f_33649632/" data-rel="4" data-found="1787004000" data-listed="0">
+  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/chairs/id-f_33649632/" data-like="https://www.1stdibs.com/furniture/seating/chairs/id-f_33649632/" data-rel="4" data-found="1787004000" data-listed="0">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://www.1stdibs.com/furniture/seating/chairs/id-f_33649632/" target="_blank" rel="noopener">Set of 4 T.H. Robsjohn-Gibbings klismos chairs, Saridis of Athens</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -407,7 +409,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/chairs/klismos-chairs-style-th-robsjohn-gibbings-reupholstered-your-fabric/id-f_34833052/" data-rel="3" data-found="1787004000" data-listed="0">
+  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/chairs/klismos-chairs-style-th-robsjohn-gibbings-reupholstered-your-fabric/id-f_34833052/" data-like="https://www.1stdibs.com/furniture/seating/chairs/klismos-chairs-style-th-robsjohn-gibbings-reupholstered-your-fabric/id-f_34833052/" data-rel="3" data-found="1787004000" data-listed="0">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://www.1stdibs.com/furniture/seating/chairs/klismos-chairs-style-th-robsjohn-gibbings-reupholstered-your-fabric/id-f_34833052/" target="_blank" rel="noopener">Klismos chairs in the style of Robsjohn-Gibbings — reupholstered in your fabric</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -425,7 +427,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/xqzqood/karekles-tipou-klismos-metachirismenes-set-3-me-plekto-kathisma-mesopolemikes.html" data-rel="1" data-found="1787004000" data-listed="1784325600">
+  <article class="card" data-key="https://vendora.gr/items/xqzqood/karekles-tipou-klismos-metachirismenes-set-3-me-plekto-kathisma-mesopolemikes.html" data-like="https://vendora.gr/items/xqzqood/karekles-tipou-klismos-metachirismenes-set-3-me-plekto-kathisma-mesopolemikes.html" data-rel="1" data-found="1787004000" data-listed="1784325600">
     <div class="photo"><img src="images/5fcae2334633.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/xqzqood/karekles-tipou-klismos-metachirismenes-set-3-me-plekto-kathisma-mesopolemikes.html" target="_blank" rel="noopener">Καρέκλες τύπου Κλισμός, σετ 3, πλεκτό κάθισμα — μεσοπολεμικές</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -443,7 +445,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/chairs/th-robsjohn-gibbings-klismos-chairs-saridis-athens/id-f_3815742/" data-rel="1" data-found="1786959000" data-listed="1455404400">
+  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/chairs/th-robsjohn-gibbings-klismos-chairs-saridis-athens/id-f_3815742/" data-like="https://www.1stdibs.com/furniture/seating/chairs/th-robsjohn-gibbings-klismos-chairs-saridis-athens/id-f_3815742/" data-rel="1" data-found="1786959000" data-listed="1455404400">
     <div class="photo"><img src="images/99c9f51b7a53.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.1stdibs.com/furniture/seating/chairs/th-robsjohn-gibbings-klismos-chairs-saridis-athens/id-f_3815742/" target="_blank" rel="noopener">T.H. Robsjohn-Gibbings klismos chairs by Saridis of Athens, 1960s — walnut, leather woven seats (3 available)</a><span class="tag rejected">Rejected</span><span class="tag mine" hidden></span></h3>
@@ -461,7 +463,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/chairs/robsjohn-gibbings-klismos-side-chairs/id-f_78537/" data-rel="1" data-found="1786959000" data-listed="1232060400">
+  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/chairs/robsjohn-gibbings-klismos-side-chairs/id-f_78537/" data-like="https://www.1stdibs.com/furniture/seating/chairs/robsjohn-gibbings-klismos-side-chairs/id-f_78537/" data-rel="1" data-found="1786959000" data-listed="1232060400">
     <div class="photo"><img src="images/3bb4032898d8.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.1stdibs.com/furniture/seating/chairs/robsjohn-gibbings-klismos-side-chairs/id-f_78537/" target="_blank" rel="noopener">Robsjohn-Gibbings klismos side chairs — walnut and muslin, made in Greece</a><span class="tag rejected">Rejected</span><span class="tag mine" hidden></span></h3>
@@ -478,7 +480,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.pamono.eu/walnut-wood-white-leather-saber-legged-klismos-dining-chair-from-pescetta" data-rel="2" data-found="1786959000" data-listed="0">
+  <article class="card" data-key="https://www.pamono.eu/walnut-wood-white-leather-saber-legged-klismos-dining-chair-from-pescetta" data-like="https://www.pamono.eu/walnut-wood-white-leather-saber-legged-klismos-dining-chair-from-pescetta" data-rel="2" data-found="1786959000" data-listed="0">
     <div class="photo"><img src="images/7020b1b7390f.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.pamono.eu/walnut-wood-white-leather-saber-legged-klismos-dining-chair-from-pescetta" target="_blank" rel="noopener">Pescetta klismos dining chair — walnut, sabre legs, white leather seat (new, customizable)</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -501,7 +503,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">Greek classical kline / neoclassical daybed, after ancient Greek prototypes &nbsp;·&nbsp; 1980s-1990s, made by Stavros Neonakis, Athens (per owner) &nbsp;·&nbsp; living room &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">Bench-form daybed with dark wood frame, column-turned elements and long cream cushion with tapestry pillows, along the living-room wall under the gilt mirror.</p>
 
-  <article class="card" data-key="https://www.proantic.com/en/1839932-19th-century-neoclassical-lxvi-style-daybed.html" data-rel="3" data-found="1794839100" data-listed="0">
+  <article class="card" data-key="https://www.proantic.com/en/1839932-19th-century-neoclassical-lxvi-style-daybed.html" data-like="https://www.proantic.com/en/1839932-19th-century-neoclassical-lxvi-style-daybed.html" data-rel="3" data-found="1794839100" data-listed="0">
     <div class="photo"><img src="images/e7b36bae4f17.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.proantic.com/en/1839932-19th-century-neoclassical-lxvi-style-daybed.html" target="_blank" rel="noopener">Neoclassical Louis XVI-style daybed, painted green and gold — late 19th century</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -519,7 +521,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/chaise-longues/klini-lounge-th-robsjohn-gibbings-saridis-athens/id-f_45418842/" data-rel="1" data-found="1787004000" data-listed="0">
+  <article class="card" data-key="https://www.1stdibs.com/furniture/seating/chaise-longues/klini-lounge-th-robsjohn-gibbings-saridis-athens/id-f_45418842/" data-like="https://www.1stdibs.com/furniture/seating/chaise-longues/klini-lounge-th-robsjohn-gibbings-saridis-athens/id-f_45418842/" data-rel="1" data-found="1787004000" data-listed="0">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://www.1stdibs.com/furniture/seating/chaise-longues/klini-lounge-th-robsjohn-gibbings-saridis-athens/id-f_45418842/" target="_blank" rel="noopener">Klini Lounge, T.H. Robsjohn-Gibbings for Saridis of Athens, 1960s — walnut &amp; leather strap</a><span class="tag rejected">Rejected</span><span class="tag mine" hidden></span></h3>
@@ -537,7 +539,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/2o58gm3/" data-rel="1" data-found="1787004000" data-listed="0">
+  <article class="card" data-key="https://vendora.gr/items/2o58gm3/" data-like="https://vendora.gr/items/2o58gm3/" data-rel="1" data-found="1787004000" data-listed="0">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/2o58gm3/" target="_blank" rel="noopener">Ξύλινο ανάκλιντρο σκαλιστό vintage — τορνευτά πόδια</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -560,7 +562,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">Greek handwoven, allover floral field (&quot;a green meadow full of flowers&quot;) &nbsp;·&nbsp; 1950s-1960s or earlier — pre-1970 ONLY (1970s+ is too new, per owner 2026-08-18) &nbsp;·&nbsp; living room &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">Gigantic room-size carpet, green ground densely covered with flowers, covering nearly the whole living-room floor in the magazine photos (print colour cast makes it look warm/red, but per the family it is green). Made at the crafts school founded by Queen Frederica in Northwestern Greece; the family also used it in a previous large house. School designs, not commercial patterns.</p>
 
-  <article class="card" data-key="https://www.1stdibs.com/furniture/rugs-carpets/western-european-rugs/vintage-greek-carpet/id-f_15063151/" data-rel="1" data-found="1786968000" data-listed="1560204000">
+  <article class="card" data-key="https://www.1stdibs.com/furniture/rugs-carpets/western-european-rugs/vintage-greek-carpet/id-f_15063151/" data-like="https://www.1stdibs.com/furniture/rugs-carpets/western-european-rugs/vintage-greek-carpet/id-f_15063151/" data-rel="1" data-found="1786968000" data-listed="1560204000">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://www.1stdibs.com/furniture/rugs-carpets/western-european-rugs/vintage-greek-carpet/id-f_15063151/" target="_blank" rel="noopener">Vintage Greek carpet, c. 1940 — hand-knotted wool, green &amp; pink floral field, 302 × 366 cm</a><span class="tag rejected">Rejected</span><span class="tag mine" hidden></span></h3>
@@ -578,7 +580,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.com/itm/326687383085" data-rel="1" data-found="1786968000" data-listed="1752530400">
+  <article class="card" data-key="https://www.ebay.com/itm/326687383085" data-like="https://www.ebay.com/itm/326687383085" data-rel="1" data-found="1786968000" data-listed="1752530400">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://www.ebay.com/itm/326687383085" target="_blank" rel="noopener">Traditional green area rug 10 × 12 ft — hand-knotted wool, floral, 1970s (actual 9&#x27;8&quot; × 12&#x27;3&quot;)</a><span class="tag rejected">Rejected</span><span class="tag mine" hidden></span></h3>
@@ -596,7 +598,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.com/itm/235755953741" data-rel="1" data-found="1786968000" data-listed="1726956000">
+  <article class="card" data-key="https://www.ebay.com/itm/235755953741" data-like="https://www.ebay.com/itm/235755953741" data-rel="1" data-found="1786968000" data-listed="1726956000">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://www.ebay.com/itm/235755953741" target="_blank" rel="noopener">Floral green traditional hand-made dining room rug, 10 × 13 ft — vintage</a><span class="tag rejected">Rejected</span><span class="tag mine" hidden></span></h3>
@@ -614,7 +616,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/keo0j5/chali-anatolia-metachirismeno-vintage-olomallo-200x260m-prasino-mpez.html" data-rel="1" data-found="1786968000" data-listed="1784239200">
+  <article class="card" data-key="https://vendora.gr/items/keo0j5/chali-anatolia-metachirismeno-vintage-olomallo-200x260m-prasino-mpez.html" data-like="https://vendora.gr/items/keo0j5/chali-anatolia-metachirismeno-vintage-olomallo-200x260m-prasino-mpez.html" data-rel="1" data-found="1786968000" data-listed="1784239200">
     <div class="photo"><img src="images/0c7f3e72a93f.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/keo0j5/chali-anatolia-metachirismeno-vintage-olomallo-200x260m-prasino-mpez.html" target="_blank" rel="noopener">Χαλί Ανατολία vintage ολόμαλλο 2.00 × 2.60 μ. — πράσινο/μπεζ, άριστη κατάσταση</a><span class="tag rejected">Rejected</span><span class="tag mine" hidden></span></h3>
@@ -637,7 +639,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">Greek handwoven, Royal Welfare Fund workshop designs &nbsp;·&nbsp; 1950s-1960s (school active from late 1940s) — pre-1970 ONLY, per owner 2026-08-18 &nbsp;·&nbsp; any &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">Standing search for any carpet from the Queen Frederica / Royal Welfare Fund (Βασιλική Πρόνοια) craft schools of Northwestern Greece — the family had several, all woven with their own sheep&#x27;s wool to the schools&#x27; own designs.</p>
 
-  <article class="card" data-key="https://www.ebay.it/itm/354530238511" data-rel="1" data-found="1787568000" data-listed="1674082800">
+  <article class="card" data-key="https://www.ebay.it/itm/354530238511" data-like="https://www.ebay.com/itm/354530238511" data-rel="1" data-found="1787568000" data-listed="1674082800">
     <div class="photo"><img src="images/d563154c6a4b.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.it/itm/354530238511" target="_blank" rel="noopener">Vintage Greek National Welfare Organisation tapestry handbag — god&#x27;s-eye and tulip motif</a><span class="tag rejected">Rejected</span><span class="tag mine" hidden></span></h3>
@@ -655,7 +657,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/zjnkd7d/chiropiito-mallino-chali-metachirismeno-schedio-kozani-230x330-ek.html" data-rel="5" data-found="1787004000" data-listed="1784325600">
+  <article class="card" data-key="https://vendora.gr/items/zjnkd7d/chiropiito-mallino-chali-metachirismeno-schedio-kozani-230x330-ek.html" data-like="https://vendora.gr/items/zjnkd7d/chiropiito-mallino-chali-metachirismeno-schedio-kozani-230x330-ek.html" data-rel="5" data-found="1787004000" data-listed="1784325600">
     <div class="photo"><img src="images/acbeb75be865.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/zjnkd7d/chiropiito-mallino-chali-metachirismeno-schedio-kozani-230x330-ek.html" target="_blank" rel="noopener">Χειροποίητο μάλλινο χαλί ΕΟΠ, σχέδιο Κοζάνη, 2.30 × 3.30 μ. — μπλε δέντρο της ζωής με άνθη</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -673,7 +675,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/oj8q0oe/chiropiito-chali-argaliou-285x390-san-kenourgio-me-zontana-chromata.html" data-rel="3" data-found="1787004000" data-listed="1784325600">
+  <article class="card" data-key="https://vendora.gr/items/oj8q0oe/chiropiito-chali-argaliou-285x390-san-kenourgio-me-zontana-chromata.html" data-like="https://vendora.gr/items/oj8q0oe/chiropiito-chali-argaliou-285x390-san-kenourgio-me-zontana-chromata.html" data-rel="3" data-found="1787004000" data-listed="1784325600">
     <div class="photo"><img src="images/e2238f8ad9c4.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/oj8q0oe/chiropiito-chali-argaliou-285x390-san-kenourgio-me-zontana-chromata.html" target="_blank" rel="noopener">Χειροποίητο χαλί αργαλειού 2.85 × 3.90 μ. — μάλλινο, ζωντανά χρώματα</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -691,7 +693,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/yk6pww/chali-mallino-pachi-ifanto-ioanninon-metachirismeno-megali-diastasi.html" data-rel="3" data-found="1787004000" data-listed="1784325600">
+  <article class="card" data-key="https://vendora.gr/items/yk6pww/chali-mallino-pachi-ifanto-ioanninon-metachirismeno-megali-diastasi.html" data-like="https://vendora.gr/items/yk6pww/chali-mallino-pachi-ifanto-ioanninon-metachirismeno-megali-diastasi.html" data-rel="3" data-found="1787004000" data-listed="1784325600">
     <div class="photo"><img src="images/1fb0096cb143.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/yk6pww/chali-mallino-pachi-ifanto-ioanninon-metachirismeno-megali-diastasi.html" target="_blank" rel="noopener">Χαλί μάλλινο παχύ υφαντό Ιωαννίνων, ~2.50 × 3.50 μ.</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -709,7 +711,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/qq47p24/kritiko-chiropiito-chali-argaliou-1920-30-megali-diastasi.html" data-rel="1" data-found="1787004000" data-listed="1786399200">
+  <article class="card" data-key="https://vendora.gr/items/qq47p24/kritiko-chiropiito-chali-argaliou-1920-30-megali-diastasi.html" data-like="https://vendora.gr/items/qq47p24/kritiko-chiropiito-chali-argaliou-1920-30-megali-diastasi.html" data-rel="1" data-found="1787004000" data-listed="1786399200">
     <div class="photo"><img src="images/d70edc455abe.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/qq47p24/kritiko-chiropiito-chali-argaliou-1920-30-megali-diastasi.html" target="_blank" rel="noopener">Κρητικό χειροποίητο χαλί αργαλειού 1920-30, μεγάλη διάσταση σαλονιού — αχρησιμοποίητο</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -727,7 +729,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.1stdibs.com/furniture/rugs-carpets/western-european-rugs/zabihi-collection-vintage-animal-bird-greek-rug-mid-20th-century/id-f_20823562" data-rel="3" data-found="1787004000" data-listed="0">
+  <article class="card" data-key="https://www.1stdibs.com/furniture/rugs-carpets/western-european-rugs/zabihi-collection-vintage-animal-bird-greek-rug-mid-20th-century/id-f_20823562" data-like="https://www.1stdibs.com/furniture/rugs-carpets/western-european-rugs/zabihi-collection-vintage-animal-bird-greek-rug-mid-20th-century/id-f_20823562" data-rel="3" data-found="1787004000" data-listed="0">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://www.1stdibs.com/furniture/rugs-carpets/western-european-rugs/zabihi-collection-vintage-animal-bird-greek-rug-mid-20th-century/id-f_20823562" target="_blank" rel="noopener">Zabihi Collection vintage Greek rug, mid-20th c. — animal &amp; bird pattern, 3.00 × 3.68 m</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -745,7 +747,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.xe.gr/diafora-eidh/xalia-antikes%7Cad-856859078.html" data-rel="1" data-found="1786968000" data-listed="1786226400">
+  <article class="card" data-key="https://www.xe.gr/diafora-eidh/xalia-antikes%7Cad-856859078.html" data-like="https://www.xe.gr/diafora-eidh/xalia-antikes%7Cad-856859078.html" data-rel="1" data-found="1786968000" data-listed="1786226400">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://www.xe.gr/diafora-eidh/xalia-antikes%7Cad-856859078.html" target="_blank" rel="noopener">Χαλί κρεμ «Ιωνίας» με κυπαρισσί πλαίσιο, ελληνική χειροτεχνία, 4.50 × 3.09 μ. — αμεταχείριστο</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -763,7 +765,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/kyz6wwx/megalo-chiropiito-chali-argaliou-340-x-250-m-san-kenourgio-me-paradosiako-schedio.html" data-rel="3" data-found="1786968000" data-listed="1784239200">
+  <article class="card" data-key="https://vendora.gr/items/kyz6wwx/megalo-chiropiito-chali-argaliou-340-x-250-m-san-kenourgio-me-paradosiako-schedio.html" data-like="https://vendora.gr/items/kyz6wwx/megalo-chiropiito-chali-argaliou-340-x-250-m-san-kenourgio-me-paradosiako-schedio.html" data-rel="3" data-found="1786968000" data-listed="1784239200">
     <div class="photo"><img src="images/0fb1c2741ff1.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/kyz6wwx/megalo-chiropiito-chali-argaliou-340-x-250-m-san-kenourgio-me-paradosiako-schedio.html" target="_blank" rel="noopener">Μεγάλο χειροποίητο χαλί αργαλειού 3.40 × 2.50 μ. — παραδοσιακό σχέδιο με άνθη, σαν καινούργιο</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -786,7 +788,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">neoclassical, after ancient Greek prototypes &nbsp;·&nbsp; 1980s-1990s, made by Stavros Neonakis, Athens (per owner) &nbsp;·&nbsp; living room &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">Large round coffee table with two levels (wooden lower shelf, glass top) and animal/hoof feet, centre of the living room in the magazine photos.</p>
 
-  <article class="card" data-key="https://www.1stdibs.com/furniture/tables/coffee-tables-cocktail-tables/maitland-smith-empire-style-large-banded-inlay-mahogany-glass-top-coffee-table/id-f_50650542/" data-rel="3" data-found="1787004000" data-listed="0">
+  <article class="card" data-key="https://www.1stdibs.com/furniture/tables/coffee-tables-cocktail-tables/maitland-smith-empire-style-large-banded-inlay-mahogany-glass-top-coffee-table/id-f_50650542/" data-like="https://www.1stdibs.com/furniture/tables/coffee-tables-cocktail-tables/maitland-smith-empire-style-large-banded-inlay-mahogany-glass-top-coffee-table/id-f_50650542/" data-rel="3" data-found="1787004000" data-listed="0">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://www.1stdibs.com/furniture/tables/coffee-tables-cocktail-tables/maitland-smith-empire-style-large-banded-inlay-mahogany-glass-top-coffee-table/id-f_50650542/" target="_blank" rel="noopener">Maitland-Smith Empire-style two-tier mahogany coffee table, inset beveled glass top</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -804,7 +806,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/eyxpjjy/vintage-diorofo-trapezaki-saloniou-saridi-san-kenourgio-mprountzos-ke-fime-giali.html" data-rel="1" data-found="1787004000" data-listed="1786485600">
+  <article class="card" data-key="https://vendora.gr/items/eyxpjjy/vintage-diorofo-trapezaki-saloniou-saridi-san-kenourgio-mprountzos-ke-fime-giali.html" data-like="https://vendora.gr/items/eyxpjjy/vintage-diorofo-trapezaki-saloniou-saridi-san-kenourgio-mprountzos-ke-fime-giali.html" data-rel="1" data-found="1787004000" data-listed="1786485600">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/eyxpjjy/vintage-diorofo-trapezaki-saloniou-saridi-san-kenourgio-mprountzos-ke-fime-giali.html" target="_blank" rel="noopener">Vintage διώροφο τραπεζάκι σαλονιού Σαρίδη — μπρούντζος και φιμέ γυαλί</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -827,7 +829,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">Greek Orthodox church manouali, used domestically as a floor candelabrum &nbsp;·&nbsp; 19th - mid 20th century &nbsp;·&nbsp; living room &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">Very large standing candle holder at the far left of the living-room magazine photo, in front of the gilt mirror: a manouali (μανουάλι), the Greek Orthodox church floor candelabrum. Tall turned baluster column on a base, crowned by one or two circular tiers ringed with many small turned candle sockets — photographed fully lit with dozens of slim candles. The bottom-left detail photo on the captions page shows the tiers and sockets up close; the caption confirms it by name (&quot;ΛΕΠΤΟΜΕΡΕΙΑ ΑΠΟ ΤΟ ΠΩΓΩΝΙΣΙΟ ΣΙΓΚΟΥΝΙ ΚΑΙ ΤΟ ΜΑΝΟΥΑΛΙ&quot;).</p>
 
-  <article class="card" data-key="https://vendora.gr/items/2ojom6q/dio-palia-mproutzina-ekklisiastika-manoualia-ipsous-230-m.html" data-rel="3" data-found="1798574400" data-listed="1798153200">
+  <article class="card" data-key="https://vendora.gr/items/2ojom6q/dio-palia-mproutzina-ekklisiastika-manoualia-ipsous-230-m.html" data-like="https://vendora.gr/items/2ojom6q/dio-palia-mproutzina-ekklisiastika-manoualia-ipsous-230-m.html" data-rel="3" data-found="1798574400" data-listed="1798153200">
     <div class="photo"><img src="images/b5f57f6ef771.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/2ojom6q/dio-palia-mproutzina-ekklisiastika-manoualia-ipsous-230-m.html" target="_blank" rel="noopener">Δύο παλιά μπρούτζινα εκκλησιαστικά μανουάλια, ύψος 2,30 μ. — ζευγάρι</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -845,7 +847,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/p4q1925/antika-epidapedio-mproutzino-manouali-gia-ena-keri-120-ek.html" data-rel="2" data-found="1798574400" data-listed="1797289200">
+  <article class="card" data-key="https://vendora.gr/items/p4q1925/antika-epidapedio-mproutzino-manouali-gia-ena-keri-120-ek.html" data-like="https://vendora.gr/items/p4q1925/antika-epidapedio-mproutzino-manouali-gia-ena-keri-120-ek.html" data-rel="2" data-found="1798574400" data-listed="1797289200">
     <div class="photo"><img src="images/05b89b1dd80d.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/p4q1925/antika-epidapedio-mproutzino-manouali-gia-ena-keri-120-ek.html" target="_blank" rel="noopener">Αντίκα επιδαπέδιο μπρούτζινο μανουάλι για ένα κερί, 120 εκ.</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -863,7 +865,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/gx1wx03/manouali-metachirismeno-vintaz-apo-masif-mproutzo.html" data-rel="5" data-found="1787176800" data-listed="1784498400">
+  <article class="card" data-key="https://vendora.gr/items/gx1wx03/manouali-metachirismeno-vintaz-apo-masif-mproutzo.html" data-like="https://vendora.gr/items/gx1wx03/manouali-metachirismeno-vintaz-apo-masif-mproutzo.html" data-rel="5" data-found="1787176800" data-listed="1784498400">
     <div class="photo"><img src="images/f631a5059e44.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/gx1wx03/manouali-metachirismeno-vintaz-apo-masif-mproutzo.html" target="_blank" rel="noopener">Μανουάλι μεταχειρισμένο, βιντάζ, από μασίφ μπρούτζο (~25 kg)</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -881,7 +883,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/306503136551" data-rel="1" data-found="1787176800" data-listed="0">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/306503136551" data-like="https://www.ebay.com/itm/306503136551" data-rel="1" data-found="1787176800" data-listed="0">
     <div class="photo"><img src="images/55400e21a752.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/306503136551" target="_blank" rel="noopener">Tall Antique Brass Floor Standing Church Candle Holder</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -904,7 +906,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">neoclassical / Louis-Philippe-to-Victorian giltwood, arched with ornate cresting &nbsp;·&nbsp; 19th - early 20th century &nbsp;·&nbsp; living room &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">Tall wall mirror hanging above the kline daybed at the left of the living-room photo: narrow arched (round-top) plate in a carved giltwood frame that rises to an elaborate openwork carved crest/finial at the top. Warm gold tone; reads as a classic pier mirror. Partly obscured in the photo by the lit manouali in front of it.</p>
 
-  <article class="card" data-key="https://www.ebay.it/itm/860273931855" data-rel="5" data-found="1798574400" data-listed="1798498800">
+  <article class="card" data-key="https://www.ebay.it/itm/860273931855" data-like="https://www.ebay.com/itm/860273931855" data-rel="5" data-found="1798574400" data-listed="1798498800">
     <div class="photo"><img src="images/6122d8eb84ac.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.it/itm/860273931855" target="_blank" rel="noopener">Specchiera in legno intagliato e dorato con cimasa — Louis XVI, mercury glass, 155 × 80 cm</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -922,7 +924,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/840219746854" data-rel="3" data-found="1798574400" data-listed="1797202800">
+  <article class="card" data-key="https://www.ebay.fr/itm/840219746854" data-like="https://www.ebay.com/itm/840219746854" data-rel="3" data-found="1798574400" data-listed="1797202800">
     <div class="photo"><img src="images/6fab6bf58bc0.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/840219746854" target="_blank" rel="noopener">Grand miroir ancien Napoléon III, fronton ajouré, 138 × 84 cm</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -940,7 +942,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/920222821544" data-rel="3" data-found="1798574400" data-listed="1796425200">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/920222821544" data-like="https://www.ebay.com/itm/920222821544" data-rel="3" data-found="1798574400" data-listed="1796425200">
     <div class="photo"><img src="images/cf68dc04914e.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/920222821544" target="_blank" rel="noopener">Large 19th Century French Rococo Revival Giltwood &amp; Gesso Mirror, c. 1860-1880 — 180 × 117 cm</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -958,7 +960,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/227529255353" data-rel="4" data-found="1798574400" data-listed="1789768800">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/227529255353" data-like="https://www.ebay.com/itm/227529255353" data-rel="4" data-found="1798574400" data-listed="1789768800">
     <div class="photo"><img src="images/ea1d4d092475.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/227529255353" target="_blank" rel="noopener">Large Louis Philippe French giltwood mirror, arched top and carved openwork crest — 159.5 × 95 cm, 19th c.</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -976,7 +978,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/yeme4xw/vintage-rokoko-toxotos-kathreftis-me-anaglifi-chrisi-korniza-154-91-ek.html" data-rel="3" data-found="1798574400" data-listed="1798066800">
+  <article class="card" data-key="https://vendora.gr/items/yeme4xw/vintage-rokoko-toxotos-kathreftis-me-anaglifi-chrisi-korniza-154-91-ek.html" data-like="https://vendora.gr/items/yeme4xw/vintage-rokoko-toxotos-kathreftis-me-anaglifi-chrisi-korniza-154-91-ek.html" data-rel="3" data-found="1798574400" data-listed="1798066800">
     <div class="photo"><img src="images/8dbb12307c79.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/yeme4xw/vintage-rokoko-toxotos-kathreftis-me-anaglifi-chrisi-korniza-154-91-ek.html" target="_blank" rel="noopener">Vintage ροκοκό τοξωτός καθρέφτης με ανάγλυφη χρυσή κορνίζα, 154 × 91 εκ.</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -994,7 +996,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.it/itm/920135555882" data-rel="4" data-found="1794839100" data-listed="1794438000">
+  <article class="card" data-key="https://www.ebay.it/itm/920135555882" data-like="https://www.ebay.com/itm/920135555882" data-rel="4" data-found="1794839100" data-listed="1794438000">
     <div class="photo"><img src="images/bd1ad15803a4.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.it/itm/920135555882" target="_blank" rel="noopener">Specchiera Luigi XV dorata con cimasa — inizi XX secolo, 140 × 68 cm</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1012,7 +1014,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.it/itm/920023129849" data-rel="3" data-found="1794839100" data-listed="1791496800">
+  <article class="card" data-key="https://www.ebay.it/itm/920023129849" data-like="https://www.ebay.com/itm/920023129849" data-rel="3" data-found="1794839100" data-listed="1791496800">
     <div class="photo"><img src="images/f1309d8e28c3.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.it/itm/920023129849" target="_blank" rel="noopener">Specchiera dorata neoclassica, legno intagliato e dorato — XX secolo, 145 × 68 cm</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1030,7 +1032,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/0yx39ze/kathreftis-antika-me-trapezaki-isodou-mparok-ifos-ke-epichrisomeni-xilini-korniza-260-x-120-ek.html" data-rel="4" data-found="1794839100" data-listed="1792969200">
+  <article class="card" data-key="https://vendora.gr/items/0yx39ze/kathreftis-antika-me-trapezaki-isodou-mparok-ifos-ke-epichrisomeni-xilini-korniza-260-x-120-ek.html" data-like="https://vendora.gr/items/0yx39ze/kathreftis-antika-me-trapezaki-isodou-mparok-ifos-ke-epichrisomeni-xilini-korniza-260-x-120-ek.html" data-rel="4" data-found="1794839100" data-listed="1792969200">
     <div class="photo"><img src="images/1543505833cd.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/0yx39ze/kathreftis-antika-me-trapezaki-isodou-mparok-ifos-ke-epichrisomeni-xilini-korniza-260-x-120-ek.html" target="_blank" rel="noopener">Καθρέφτης αντίκα με επιχρυσωμένη ξύλινη κορνίζα και κονσόλα, 260 × 120 εκ.</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1048,7 +1050,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/278430628683" data-rel="1" data-found="1791130500" data-listed="1790978400">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/278430628683" data-like="https://www.ebay.com/itm/278430628683" data-rel="1" data-found="1791130500" data-listed="1790978400">
     <div class="photo"><img src="images/21d0de8f5b62.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/278430628683" target="_blank" rel="noopener">Large gilt mirror, arched top with carved crest, 157 × 84 cm</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -1066,7 +1068,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.es/itm/376567490686" data-rel="3" data-found="1791130500" data-listed="1758492000">
+  <article class="card" data-key="https://www.ebay.es/itm/376567490686" data-like="https://www.ebay.com/itm/376567490686" data-rel="3" data-found="1791130500" data-listed="1758492000">
     <div class="photo"><img src="images/0861d6e80f65.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.es/itm/376567490686" target="_blank" rel="noopener">Specchiera antica dorata e laccata, Napoleone III, 125 × 80 cm</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1084,7 +1086,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/11y194z/epitichios-kathreftis-gallikou-tipou-louis-xvi-me-skalisti-chrisi-korniza.html" data-rel="1" data-found="1787176800" data-listed="1787090400">
+  <article class="card" data-key="https://vendora.gr/items/11y194z/epitichios-kathreftis-gallikou-tipou-louis-xvi-me-skalisti-chrisi-korniza.html" data-like="https://vendora.gr/items/11y194z/epitichios-kathreftis-gallikou-tipou-louis-xvi-me-skalisti-chrisi-korniza.html" data-rel="1" data-found="1787176800" data-listed="1787090400">
     <div class="photo"><img src="images/cec795842801.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/11y194z/epitichios-kathreftis-gallikou-tipou-louis-xvi-me-skalisti-chrisi-korniza.html" target="_blank" rel="noopener">Επιτοίχιος καθρέφτης γαλλικού τύπου Louis XVI με σκαλιστή χρυσή κορνίζα</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -1102,7 +1104,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/ky6gq4x/kathreftis-skalistos-apo-agiaso-chiropiitos-apo-kamaro.html" data-rel="1" data-found="1787176800" data-listed="1786658400">
+  <article class="card" data-key="https://vendora.gr/items/ky6gq4x/kathreftis-skalistos-apo-agiaso-chiropiitos-apo-kamaro.html" data-like="https://vendora.gr/items/ky6gq4x/kathreftis-skalistos-apo-agiaso-chiropiitos-apo-kamaro.html" data-rel="1" data-found="1787176800" data-listed="1786658400">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/ky6gq4x/kathreftis-skalistos-apo-agiaso-chiropiitos-apo-kamaro.html" target="_blank" rel="noopener">Καθρέφτης σκαλιστός από Αγιάσο, χειροποίητος</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -1120,7 +1122,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.com/itm/147505837401" data-rel="1" data-found="1787176800" data-listed="0">
+  <article class="card" data-key="https://www.ebay.com/itm/147505837401" data-like="https://www.ebay.com/itm/147505837401" data-rel="1" data-found="1787176800" data-listed="0">
     <div class="photo"><img src="images/3d30e83906c9.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.com/itm/147505837401" target="_blank" rel="noopener">Antique Neoclassical-style giltwood pier mirror</a><span class="tag rejected">Rejected</span><span class="tag mine" hidden></span></h3>
@@ -1143,7 +1145,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">watercolor still life of flowers (tulips), loose modern hand &nbsp;·&nbsp; 20th century (photographed in the house early 1990s) &nbsp;·&nbsp; living room &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">Framed watercolor of tulips/flowers on the living-room wall above the round table (light frame, pale mat, pink-red tulips on long stems). The magazine caption credits it: &quot;Η ΑΚΟΥΑΡΕΛΑ ΕΙΝΑΙ ΤΗΣ GUDRUN VON LEITNEZ&quot; — almost certainly Gudrun von Leitner (spelling per caption may be garbled). A second flower picture — roses with a bird, Japanese in feeling — hangs in the bedroom photo and may be by the same hand.</p>
 
-  <article class="card" data-key="https://www.ebay.de/itm/168920287859" data-rel="5" data-found="1798574400" data-listed="1796943600">
+  <article class="card" data-key="https://www.ebay.de/itm/168920287859" data-like="https://www.ebay.com/itm/168920287859" data-rel="5" data-found="1798574400" data-listed="1796943600">
     <div class="photo"><img src="images/057fa81ea95e.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/168920287859" target="_blank" rel="noopener">Gudrun von Leitner — «Life after Eden», 1972, signed colour silkscreen, edition of 100</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1161,7 +1163,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/860224508711" data-rel="3" data-found="1798574400" data-listed="1796943600">
+  <article class="card" data-key="https://www.ebay.de/itm/860224508711" data-like="https://www.ebay.com/itm/860224508711" data-rel="3" data-found="1798574400" data-listed="1796943600">
     <div class="photo"><img src="images/f8462ba67f2b.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/860224508711" target="_blank" rel="noopener">Gudrun von Leitner — «It&#x27;s my love», 1972, signed colour silkscreen, edition of 200</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1179,7 +1181,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/940164604161" data-rel="3" data-found="1798574400" data-listed="1797030000">
+  <article class="card" data-key="https://www.ebay.de/itm/940164604161" data-like="https://www.ebay.com/itm/940164604161" data-rel="3" data-found="1798574400" data-listed="1797030000">
     <div class="photo"><img src="images/f5e1f27e3a4b.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/940164604161" target="_blank" rel="noopener">Gudrun von Leitner — «Intérieur», Paris 1986, original oil on aluminium paper, framed</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1197,7 +1199,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/940164602844" data-rel="3" data-found="1798574400" data-listed="1797030000">
+  <article class="card" data-key="https://www.ebay.de/itm/940164602844" data-like="https://www.ebay.com/itm/940164602844" data-rel="3" data-found="1798574400" data-listed="1797030000">
     <div class="photo"><img src="images/f39188a8bc1c.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/940164602844" target="_blank" rel="noopener">Gudrun von Leitner — «Les toits de Paris», 1986, original oil on Arches paper, 65 × 50 cm</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1215,7 +1217,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/940164605842" data-rel="2" data-found="1798574400" data-listed="1797030000">
+  <article class="card" data-key="https://www.ebay.de/itm/940164605842" data-like="https://www.ebay.com/itm/940164605842" data-rel="2" data-found="1798574400" data-listed="1797030000">
     <div class="photo"><img src="images/1538128beeb2.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/940164605842" target="_blank" rel="noopener">Gudrun von Leitner — «Ostern in Meurice», 2008, original signed photo collage, framed</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1233,7 +1235,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/860224617161" data-rel="4" data-found="1794839100" data-listed="1796943600">
+  <article class="card" data-key="https://www.ebay.de/itm/860224617161" data-like="https://www.ebay.com/itm/860224617161 https://www.ebay.com/itm/168283714343" data-rel="4" data-found="1794839100" data-listed="1796943600">
     <div class="photo"><img src="images/e8111821016a.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/860224617161" target="_blank" rel="noopener">Gudrun von Leitner — Adams Galleries, Athens 1998, hand-signed exhibition poster</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1251,7 +1253,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/860224617053" data-rel="3" data-found="1794839100" data-listed="1796943600">
+  <article class="card" data-key="https://www.ebay.de/itm/860224617053" data-like="https://www.ebay.com/itm/860224617053 https://www.ebay.com/itm/168283714303" data-rel="3" data-found="1794839100" data-listed="1796943600">
     <div class="photo"><img src="images/bd48d74716fd.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/860224617053" target="_blank" rel="noopener">Gudrun von Leitner — Galerie André Biren, Paris 1974, original colour lithograph poster</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1269,7 +1271,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/226293417342" data-rel="3" data-found="1791130500" data-listed="1723586400">
+  <article class="card" data-key="https://www.ebay.de/itm/226293417342" data-like="https://www.ebay.com/itm/226293417342" data-rel="3" data-found="1791130500" data-listed="1723586400">
     <div class="photo"><img src="images/3bd640529d9d.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/226293417342" target="_blank" rel="noopener">Gudrun von Leitner — «Denkmal», 1972, signed original colour silkscreen</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1287,7 +1289,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/940073870986" data-rel="2" data-found="1787568000" data-listed="1794006000">
+  <article class="card" data-key="https://www.ebay.de/itm/940073870986" data-like="https://www.ebay.com/itm/940073870986 https://www.ebay.com/itm/277825896143" data-rel="2" data-found="1787568000" data-listed="1794006000">
     <div class="photo"><img src="images/791818cb22cf.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/940073870986" target="_blank" rel="noopener">Gudrun von Leitner — Stationen 1967–1987 (monograph, ed. Renate Kammer)</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1305,7 +1307,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/226430601917" data-rel="1" data-found="1787568000" data-listed="1730588400">
+  <article class="card" data-key="https://www.ebay.de/itm/226430601917" data-like="https://www.ebay.com/itm/226430601917" data-rel="1" data-found="1787568000" data-listed="1730588400">
     <div class="photo"><img src="images/77075f09d96e.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/226430601917" target="_blank" rel="noopener">Gudrun von Leitner — Zwischen Wolke und Tulpe (Galerie von Loep exhibition catalogue)</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -1323,7 +1325,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/192955138219" data-rel="1" data-found="1787218200" data-listed="0">
+  <article class="card" data-key="https://www.ebay.fr/itm/192955138219" data-like="https://www.ebay.com/itm/192955138219" data-rel="1" data-found="1787218200" data-listed="0">
     <div class="photo"><img src="images/45e8b013001b.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/192955138219" target="_blank" rel="noopener">Gudrun von LEITNER — GRAVURES, DESSINS ET PROJETS, 10 gravures signées (Adam Biro)</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -1341,7 +1343,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/234506116587" data-rel="4" data-found="1787218200" data-listed="0">
+  <article class="card" data-key="https://www.ebay.de/itm/234506116587" data-like="https://www.ebay.com/itm/234506116587" data-rel="4" data-found="1787218200" data-listed="0">
     <div class="photo"><img src="images/4d1e8a97ee2a.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/234506116587" target="_blank" rel="noopener">Gudrun von Leitner — Originalradierung «Tulpe der Wolke» 1970, handsigniert, Blattgoldrahmen</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1359,7 +1361,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/221436054648" data-rel="4" data-found="1787218200" data-listed="0">
+  <article class="card" data-key="https://www.ebay.de/itm/221436054648" data-like="https://www.ebay.com/itm/221436054648" data-rel="4" data-found="1787218200" data-listed="0">
     <div class="photo"><img src="images/5874ef75bd95.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/221436054648" target="_blank" rel="noopener">Gudrun von Leitner — Farblithographie, mediterranes Griechenland (Greek house)</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1377,7 +1379,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.it/itm/186467089723" data-rel="3" data-found="1787218200" data-listed="0">
+  <article class="card" data-key="https://www.ebay.it/itm/186467089723" data-like="https://www.ebay.com/itm/186467089723" data-rel="3" data-found="1787218200" data-listed="0">
     <div class="photo"><img src="images/f97fe28341c7.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.it/itm/186467089723" target="_blank" rel="noopener">Gudrun von Leitner — lot of 2 signed E.A. colour lithographs from the Yannis Ritsos book, 1987</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1395,7 +1397,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/198157403303" data-rel="3" data-found="1787218200" data-listed="0">
+  <article class="card" data-key="https://www.ebay.de/itm/198157403303" data-like="https://www.ebay.com/itm/198157403303" data-rel="3" data-found="1787218200" data-listed="0">
     <div class="photo"><img src="images/f42059d3105f.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/198157403303" target="_blank" rel="noopener">Gudrun von Leitner — «Springtime in Paris», Öl auf Papier / Monotypie, 1986</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1413,7 +1415,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/183961767927" data-rel="3" data-found="1787218200" data-listed="0">
+  <article class="card" data-key="https://www.ebay.fr/itm/183961767927" data-like="https://www.ebay.com/itm/183961767927" data-rel="3" data-found="1787218200" data-listed="0">
     <div class="photo"><img src="images/6844acf25c2c.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/183961767927" target="_blank" rel="noopener">Gudrun von Leitner — Radierung «Farben für Tulpentüren», I/VII, signiert</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1436,7 +1438,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">framed works on paper — watercolors and a drawing &nbsp;·&nbsp; 20th century &nbsp;·&nbsp; various &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">The other framed artworks visible in the magazine scans, artists not named in the captions. (1) Dining room, left wall: watercolor landscape — mountains and dark cypress-like trees, Greek in feeling — in a pale silver/grey frame with a wide mat. (2) Dining room, right wall: taller dark botanical painting, reads as irises on a light ground. (3) Bedroom/study with the pink sofa: framed figure drawing or sketch (single standing figure, loose dark strokes) above the sofa. Exact identification needs the family&#x27;s memory of the artists.</p>
 
-  <article class="card" data-key="https://www.ebay.it/itm/327145421895" data-rel="4" data-found="1798574400" data-listed="1778104800">
+  <article class="card" data-key="https://www.ebay.it/itm/327145421895" data-like="https://www.ebay.com/itm/327145421895" data-rel="4" data-found="1798574400" data-listed="1778104800">
     <div class="photo"><img src="images/1270df7a798c.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.it/itm/327145421895" target="_blank" rel="noopener">Louka Mavroulidis — Greek coastal landscape with mountains, signed watercolour, framed</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1454,7 +1456,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/127805642636" data-rel="1" data-found="1794839100" data-listed="1775944800">
+  <article class="card" data-key="https://www.ebay.de/itm/127805642636" data-like="https://www.ebay.com/itm/127805642636" data-rel="1" data-found="1794839100" data-listed="1775944800">
     <div class="photo"><img src="images/13770a92c207.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/127805642636" target="_blank" rel="noopener">Pair of signed watercolours, Spetses island views — mid 20th century</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -1472,7 +1474,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/117511522091" data-rel="3" data-found="1791130500" data-listed="1794092400">
+  <article class="card" data-key="https://www.ebay.de/itm/117511522091" data-like="https://www.ebay.com/itm/117511522091" data-rel="3" data-found="1791130500" data-listed="1794092400">
     <div class="photo"><img src="images/510325cde8be.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/117511522091" target="_blank" rel="noopener">Angela Mulliner — white water iris, original watercolour, framed</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1490,7 +1492,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.it/itm/137653713117" data-rel="1" data-found="1787568000" data-listed="1787522400">
+  <article class="card" data-key="https://www.ebay.it/itm/137653713117" data-like="https://www.ebay.com/itm/137653713117" data-rel="1" data-found="1787568000" data-listed="1787522400">
     <div class="photo"><img src="images/79725dc9833d.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.it/itm/137653713117" target="_blank" rel="noopener">Original 1921 watercolor, Greek column ruins, signed with initials V.J.C</a><span class="tag rejected">Rejected</span><span class="tag mine" hidden></span></h3>
@@ -1508,7 +1510,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.it/itm/187091582441" data-rel="3" data-found="1787568000" data-listed="1743202800">
+  <article class="card" data-key="https://www.ebay.it/itm/187091582441" data-like="https://www.ebay.com/itm/187091582441" data-rel="3" data-found="1787568000" data-listed="1743202800">
     <div class="photo"><img src="images/086919e9e3c6.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.it/itm/187091582441" target="_blank" rel="noopener">Themos Avgerinos — signed miniature Greek landscape watercolor</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1526,7 +1528,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.com/itm/178453180714" data-rel="1" data-found="1787568000" data-listed="1788040800">
+  <article class="card" data-key="https://www.ebay.com/itm/178453180714" data-like="https://www.ebay.com/itm/178453180714" data-rel="1" data-found="1787568000" data-listed="1788040800">
     <div class="photo"><img src="images/8866f2bf3b7e.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.com/itm/178453180714" target="_blank" rel="noopener">Set of 3 Greek-island watercolors, signed Schmitts — Mediterranean village scenes</a><span class="tag rejected">Rejected</span><span class="tag mine" hidden></span></h3>
@@ -1544,7 +1546,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.it/itm/184698998918" data-rel="3" data-found="1787218200" data-listed="0">
+  <article class="card" data-key="https://www.ebay.it/itm/184698998918" data-like="https://www.ebay.com/itm/184698998918" data-rel="3" data-found="1787218200" data-listed="0">
     <div class="photo"><img src="images/7f95a4dbd4ec.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.it/itm/184698998918" target="_blank" rel="noopener">Παλιά ακουαρέλα — ελληνικό τοπίο με σπίτι και δέντρα, υπογεγραμμένη «Δ. Χαλβατζή»</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1562,7 +1564,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/117351649599" data-rel="1" data-found="1787218200" data-listed="0">
+  <article class="card" data-key="https://www.ebay.de/itm/117351649599" data-like="https://www.ebay.com/itm/117351649599" data-rel="1" data-found="1787218200" data-listed="0">
     <div class="photo"><img src="images/2f863b821c8a.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/117351649599" target="_blank" rel="noopener">Vintage 1950s blue iris still-life oil painting, framed, 27&quot; × 23&quot;</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -1585,7 +1587,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">Greek island folk, Mytilene/Lesbos dowry chest (κασέλα προίκας) &nbsp;·&nbsp; 19th - early 20th century &nbsp;·&nbsp; unknown (photo pending) &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">Traditional dowry chest (κασέλα/σεντούκι) from Mytilene, Lesbos: rectangular lidded chest on a plinth or short feet, the front panel carved in the island manner — rosettes, cypress trees, vases of flowers, birds — sometimes with small drawers in the base and traces of original paint. Exact carving pattern, colour and size to be confirmed from the owner&#x27;s photo when uploaded.</p>
 
-  <article class="card" data-key="https://www.ebay.com/itm/920050478178" data-rel="3" data-found="1794839100" data-listed="1792274400">
+  <article class="card" data-key="https://www.ebay.com/itm/920050478178" data-like="https://www.ebay.com/itm/920050478178" data-rel="3" data-found="1794839100" data-listed="1792274400">
     <div class="photo"><img src="images/2a3832659049.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.com/itm/920050478178" target="_blank" rel="noopener">Antique Greek island chest from Chios, solid beech — 1850-1900</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1603,7 +1605,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/6k7enzm/afthentiki-elliniki-chiropiiti-zografisti-kasela-gamou-teli-19ou-arches-20ou-eona.html" data-rel="4" data-found="1787090400" data-listed="1785276000">
+  <article class="card" data-key="https://vendora.gr/items/6k7enzm/afthentiki-elliniki-chiropiiti-zografisti-kasela-gamou-teli-19ou-arches-20ou-eona.html" data-like="https://vendora.gr/items/6k7enzm/afthentiki-elliniki-chiropiiti-zografisti-kasela-gamou-teli-19ou-arches-20ou-eona.html" data-rel="4" data-found="1787090400" data-listed="1785276000">
     <div class="photo"><img src="images/13f82a65d17c.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/6k7enzm/afthentiki-elliniki-chiropiiti-zografisti-kasela-gamou-teli-19ou-arches-20ou-eona.html" target="_blank" rel="noopener">Αυθεντική Ελληνική Χειροποίητη Ζωγραφιστή Κασέλα Γάμου, τέλη 19ου - αρχές 20ού αιώνα</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1621,7 +1623,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/p4p9dko/kasela-gamou-metachirismeni-me-zografisti-diakosmisi-peripou-1900.html" data-rel="4" data-found="1787090400" data-listed="1784412000">
+  <article class="card" data-key="https://vendora.gr/items/p4p9dko/kasela-gamou-metachirismeni-me-zografisti-diakosmisi-peripou-1900.html" data-like="https://vendora.gr/items/p4p9dko/kasela-gamou-metachirismeni-me-zografisti-diakosmisi-peripou-1900.html" data-rel="4" data-found="1787090400" data-listed="1784412000">
     <div class="photo"><img src="images/44c09b4abb19.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/p4p9dko/kasela-gamou-metachirismeni-me-zografisti-diakosmisi-peripou-1900.html" target="_blank" rel="noopener">Κασέλα γάμου με ζωγραφιστή διακόσμηση, περίπου 1900</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1639,7 +1641,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.car.gr/xyma/view/340894839-kasela-skalisti-xeiropoiiti" data-rel="3" data-found="1787090400" data-listed="1787004000">
+  <article class="card" data-key="https://www.car.gr/xyma/view/340894839-kasela-skalisti-xeiropoiiti" data-like="https://www.car.gr/xyma/view/340894839-kasela-skalisti-xeiropoiiti" data-rel="3" data-found="1787090400" data-listed="1787004000">
     <div class="photo"><img src="images/d406dd705290.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.car.gr/xyma/view/340894839-kasela-skalisti-xeiropoiiti" target="_blank" rel="noopener">Κασέλα σκαλιστή χειροποίητη — μασίφ ξύλο, 86 × 42 × 45 εκ.</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1668,7 +1670,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">Greek classical / neoclassical walnut desk chair (klismos or captain&#x27;s form) &nbsp;·&nbsp; antique or 1950s-1990s Greek workshop &nbsp;·&nbsp; study &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">A desk chair to pair with the old wooden Neonakis-school desk: same dark carved-walnut antique character as the klismos chairs and daybed — curved gondola/klismos back or classic captain&#x27;s/bergère desk form. An antique wooden swivel desk chair is acceptable if the wood and lines match. NOT a modern office chair, and per owner (2026-08-20) no more regular side chairs.</p>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/168811754547" data-rel="4" data-found="1798574400" data-listed="1792706400">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/168811754547" data-like="https://www.ebay.com/itm/168811754547" data-rel="4" data-found="1798574400" data-listed="1792706400">
     <div class="photo"><img src="images/677bf85701e5.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/168811754547" target="_blank" rel="noopener">Victorian walnut captain&#x27;s swivel desk chair, cane seat</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1686,7 +1688,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.proantic.com/en/1881413-regency-style-mahogany-writing-desk-and-gondola-back-chair-19th-century.html" data-rel="3" data-found="1798574400" data-listed="0">
+  <article class="card" data-key="https://www.proantic.com/en/1881413-regency-style-mahogany-writing-desk-and-gondola-back-chair-19th-century.html" data-like="https://www.proantic.com/en/1881413-regency-style-mahogany-writing-desk-and-gondola-back-chair-19th-century.html" data-rel="3" data-found="1798574400" data-listed="0">
     <div class="photo"><img src="images/1209040c54fb.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.proantic.com/en/1881413-regency-style-mahogany-writing-desk-and-gondola-back-chair-19th-century.html" target="_blank" rel="noopener">Regency-style mahogany writing desk with matching gondola-back chair — 19th century</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1704,7 +1706,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/327524650451" data-rel="3" data-found="1798574400" data-listed="1798066800">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/327524650451" data-like="https://www.ebay.com/itm/327524650451" data-rel="3" data-found="1798574400" data-listed="1798066800">
     <div class="photo"><img src="images/d3f6257f1e81.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/327524650451" target="_blank" rel="noopener">Antique mahogany library desk chair, continuous scroll arms — c. 1890-1910</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1722,7 +1724,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/287793524312" data-rel="3" data-found="1798574400" data-listed="1796943600">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/287793524312" data-like="https://www.ebay.com/itm/287793524312" data-rel="3" data-found="1798574400" data-listed="1796943600">
     <div class="photo"><img src="images/1b4746ad43ad.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/287793524312" target="_blank" rel="noopener">Antique captain&#x27;s swivel desk chair, lyre back, four sabre legs — c. 1890-1910</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1740,7 +1742,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/800880451683" data-rel="4" data-found="1794839100" data-listed="1793833200">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/800880451683" data-like="https://www.ebay.com/itm/800880451683" data-rel="4" data-found="1794839100" data-listed="1793833200">
     <div class="photo"><img src="images/bab39a29f668.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/800880451683" target="_blank" rel="noopener">19th-century carved walnut X-frame desk armchair, leather seat</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1758,7 +1760,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/127660791742" data-rel="4" data-found="1794839100" data-listed="1769986800">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/127660791742" data-like="https://www.ebay.com/itm/127660791742" data-rel="4" data-found="1794839100" data-listed="1769986800">
     <div class="photo"><img src="images/f4599d6ee019.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/127660791742" target="_blank" rel="noopener">Victorian walnut captain&#x27;s swivel chair with cane seat</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1776,7 +1778,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/287670680133" data-rel="1" data-found="1794839100" data-listed="1792706400">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/287670680133" data-like="https://www.ebay.com/itm/287670680133" data-rel="1" data-found="1794839100" data-listed="1792706400">
     <div class="photo"><img src="images/493f72dd5bdd.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/287670680133" target="_blank" rel="noopener">Late Victorian mahogany captain&#x27;s swivel desk chair</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -1794,7 +1796,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/800917611224" data-rel="1" data-found="1794839100" data-listed="1794610800">
+  <article class="card" data-key="https://www.ebay.fr/itm/800917611224" data-like="https://www.ebay.com/itm/800917611224" data-rel="1" data-found="1794839100" data-listed="1794610800">
     <div class="photo"><img src="images/8c7becf00dff.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/800917611224" target="_blank" rel="noopener">Fauteuil de bureau ancien, dossier gondole, cuir et bois</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -1812,7 +1814,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/298685322175" data-rel="3" data-found="1794839100" data-listed="1789682400">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/298685322175" data-like="https://www.ebay.com/itm/298685322175" data-rel="3" data-found="1794839100" data-listed="1789682400">
     <div class="photo"><img src="images/38811e1d0cec.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/298685322175" target="_blank" rel="noopener">Walnut office armchair by A.M. Coleman &amp; Co., London — c. 1900</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1830,7 +1832,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/gxqy0w2/grafio-antika-apo-karidia-ke-peristrefomeni-karekla-apo-ti-dekaetia-tou-1940-anapaleomeno.html" data-rel="4" data-found="1794839100" data-listed="0">
+  <article class="card" data-key="https://vendora.gr/items/gxqy0w2/grafio-antika-apo-karidia-ke-peristrefomeni-karekla-apo-ti-dekaetia-tou-1940-anapaleomeno.html" data-like="https://vendora.gr/items/gxqy0w2/grafio-antika-apo-karidia-ke-peristrefomeni-karekla-apo-ti-dekaetia-tou-1940-anapaleomeno.html" data-rel="4" data-found="1794839100" data-listed="0">
     <div class="photo"><img src="images/387cdbb5f1f2.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/gxqy0w2/grafio-antika-apo-karidia-ke-peristrefomeni-karekla-apo-ti-dekaetia-tou-1940-anapaleomeno.html" target="_blank" rel="noopener">Περιστρεφόμενη καρέκλα γραφείου, μασίφ ξύλο και δέρμα — δεκαετία 1940 (με γραφείο καρυδιάς)</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1848,7 +1850,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/920010813796" data-rel="4" data-found="1791130500" data-listed="1791151200">
+  <article class="card" data-key="https://www.ebay.fr/itm/920010813796" data-like="https://www.ebay.com/itm/920010813796" data-rel="4" data-found="1791130500" data-listed="1791151200">
     <div class="photo"><img src="images/846d4ed63a4d.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/920010813796" target="_blank" rel="noopener">Fauteuil de bureau ancien en bois sculpté, assise cannée — XIXe siècle</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1866,7 +1868,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/137599264545" data-rel="1" data-found="1791130500" data-listed="1786140000">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/137599264545" data-like="https://www.ebay.com/itm/137599264545" data-rel="1" data-found="1791130500" data-listed="1786140000">
     <div class="photo"><img src="images/daa08579af7f.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/137599264545" target="_blank" rel="noopener">Victorian captain&#x27;s mahogany office swivel chair</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -1884,7 +1886,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/198606118778" data-rel="3" data-found="1791130500" data-listed="1788040800">
+  <article class="card" data-key="https://www.ebay.fr/itm/198606118778" data-like="https://www.ebay.com/itm/198606118778" data-rel="3" data-found="1791130500" data-listed="1788040800">
     <div class="photo"><img src="images/54c7f683e212.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/198606118778" target="_blank" rel="noopener">Fauteuil ancien en bois massif sculpté, style Empire / Restauration, velours</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1902,7 +1904,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/p4jxxy1/angliki-antika-karekla-grafiou-masif-xilo-karidias-chiropiito-skalisma-kafe-dermatino-kathisma.html" data-rel="4" data-found="1787176800" data-listed="1784498400">
+  <article class="card" data-key="https://vendora.gr/items/p4jxxy1/angliki-antika-karekla-grafiou-masif-xilo-karidias-chiropiito-skalisma-kafe-dermatino-kathisma.html" data-like="https://vendora.gr/items/p4jxxy1/angliki-antika-karekla-grafiou-masif-xilo-karidias-chiropiito-skalisma-kafe-dermatino-kathisma.html" data-rel="4" data-found="1787176800" data-listed="1784498400">
     <div class="photo"><img src="images/b0fe0a2a0f18.webp" alt=""></div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/p4jxxy1/angliki-antika-karekla-grafiou-masif-xilo-karidias-chiropiito-skalisma-kafe-dermatino-kathisma.html" target="_blank" rel="noopener">Αγγλική αντίκα καρέκλα γραφείου — μασίφ καρυδιά, χειροποίητο σκάλισμα, δερμάτινο κάθισμα</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1925,7 +1927,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">Murano crystal/glass pitcher, deep red, curved handle, flared spout &nbsp;·&nbsp; mid 20th century or earlier (&quot;old&quot; per the magazine caption) &nbsp;·&nbsp; kitchen (photographed by the kitchen curtain) &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">Old red jug of Murano crystal, photographed in close-up in front of the kitchen&#x27;s handmade lace curtain: deep ruby red, bulbous body, tall pinched spout and a high curved handle. Caption: &quot;ΜΙΑ ΠΑΛΙΑ ΚΟΚΚΙΝΗ ΚΑΝΑΤΑ ΑΠΟ ΚΡΥΣΤΑΛΛΟ MURANO&quot;.</p>
 
-  <article class="card" data-key="https://www.ebay.it/itm/298568952822" data-rel="3" data-found="1798574400" data-listed="1786140000">
+  <article class="card" data-key="https://www.ebay.it/itm/298568952822" data-like="https://www.ebay.com/itm/298568952822" data-rel="3" data-found="1798574400" data-listed="1786140000">
     <div class="photo"><img src="images/3ac2658e86fe.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.it/itm/298568952822" target="_blank" rel="noopener">Red blown Murano glass jug with long spout and clear foot — 1970s</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1943,7 +1945,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.de/itm/287769953574" data-rel="4" data-found="1794839100" data-listed="1795993200">
+  <article class="card" data-key="https://www.ebay.de/itm/287769953574" data-like="https://www.ebay.com/itm/287769953574 https://www.ebay.com/itm/286834313443" data-rel="4" data-found="1794839100" data-listed="1795993200">
     <div class="photo"><img src="images/73affc93de1e.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.de/itm/287769953574" target="_blank" rel="noopener">Carlo Moretti, Murano — large red cased-glass jug with clear handle, 38 cm</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -1961,7 +1963,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.es/itm/206215850088" data-rel="1" data-found="1794839100" data-listed="1776376800">
+  <article class="card" data-key="https://www.ebay.es/itm/206215850088" data-like="https://www.ebay.com/itm/206215850088" data-rel="1" data-found="1794839100" data-listed="1776376800">
     <div class="photo"><img src="images/e714faed5f79.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.es/itm/206215850088" target="_blank" rel="noopener">Ruby-red speckled glass jug with clear handle, Murano/Empoli — 27 cm</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -1979,7 +1981,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.com/itm/389569971280" data-rel="1" data-found="1788107400" data-listed="1769986800">
+  <article class="card" data-key="https://www.ebay.com/itm/389569971280" data-like="https://www.ebay.com/itm/389569971280" data-rel="1" data-found="1788107400" data-listed="1769986800">
     <div class="photo"><img src="images/86e88a729776.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.com/itm/389569971280" target="_blank" rel="noopener">Vintage 15&quot; Red Vase Decanter Cased Glass Murano MCM Retro Italy Pitcher</a><span class="tag rejected">Rejected</span><span class="tag mine" hidden></span></h3>
@@ -2002,7 +2004,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">French bouillotte lamp — brass candelabra base, adjustable shade on stem &nbsp;·&nbsp; 19th - mid 20th century &nbsp;·&nbsp; living room &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">Table lamp visible twice in the scans (on the round table under the tulip aquarelle, and on the table with the Libyan silver): brass bouillotte form with candle-arm base, central stem rising through a broad conical shade with a decorative key/finial at the top.</p>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/188933278846" data-rel="4" data-found="1798574400" data-listed="1789423200">
+  <article class="card" data-key="https://www.ebay.fr/itm/188933278846" data-like="https://www.ebay.com/itm/188933278846" data-rel="4" data-found="1798574400" data-listed="1789423200">
     <div class="photo"><img src="images/f4bd9e0f9dc0.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/188933278846" target="_blank" rel="noopener">Lampe bouillotte ancienne en bronze massif, 2 feux, style Louis XVI, abat-jour tôle crème</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2020,7 +2022,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/267832209754" data-rel="3" data-found="1798574400" data-listed="1793660400">
+  <article class="card" data-key="https://www.ebay.fr/itm/267832209754" data-like="https://www.ebay.com/itm/267832209754" data-rel="3" data-found="1798574400" data-listed="1793660400">
     <div class="photo"><img src="images/faef803831f0.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/267832209754" target="_blank" rel="noopener">Lampe bouillotte ancienne en bronze, bras cygnes, abat-jour tôle noire — 48 cm</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2038,7 +2040,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/257844395603" data-rel="4" data-found="1794839100" data-listed="1794178800">
+  <article class="card" data-key="https://www.ebay.fr/itm/257844395603" data-like="https://www.ebay.com/itm/257844395603" data-rel="4" data-found="1794839100" data-listed="1794178800">
     <div class="photo"><img src="images/a7cc81e328b0.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/257844395603" target="_blank" rel="noopener">Lampe bouillotte ancienne en laiton massif, style Empire, abat-jour en tôle</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2056,7 +2058,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.it/itm/940027797931" data-rel="1" data-found="1794839100" data-listed="1792447200">
+  <article class="card" data-key="https://www.ebay.it/itm/940027797931" data-like="https://www.ebay.com/itm/940027797931" data-rel="1" data-found="1794839100" data-listed="1792447200">
     <div class="photo"><img src="images/078f98f9bd7e.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.it/itm/940027797931" target="_blank" rel="noopener">Ancienne lampe bouillotte style Empire, 3 feux — 59 cm</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -2074,7 +2076,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.proantic.com/en/1840865-french-empire-style-gilt-brass-bouillotte-table-lamp-circa-1930.html" data-rel="4" data-found="1794839100" data-listed="0">
+  <article class="card" data-key="https://www.proantic.com/en/1840865-french-empire-style-gilt-brass-bouillotte-table-lamp-circa-1930.html" data-like="https://www.proantic.com/en/1840865-french-empire-style-gilt-brass-bouillotte-table-lamp-circa-1930.html" data-rel="4" data-found="1794839100" data-listed="0">
     <div class="photo"><img src="images/ce5891dfedc3.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.proantic.com/en/1840865-french-empire-style-gilt-brass-bouillotte-table-lamp-circa-1930.html" target="_blank" rel="noopener">French Empire-style gilt-brass bouillotte lamp — c. 1930</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2092,7 +2094,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.proantic.com/en/1848536-large-gilt-bronze-quotbouillottequot-lamp-from-the-late-17th-century-louis-xvi-period.h.html" data-rel="3" data-found="1794839100" data-listed="0">
+  <article class="card" data-key="https://www.proantic.com/en/1848536-large-gilt-bronze-quotbouillottequot-lamp-from-the-late-17th-century-louis-xvi-period.h.html" data-like="https://www.proantic.com/en/1848536-large-gilt-bronze-quotbouillottequot-lamp-from-the-late-17th-century-louis-xvi-period.h.html" data-rel="3" data-found="1794839100" data-listed="0">
     <div class="photo"><img src="images/02d860338cff.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.proantic.com/en/1848536-large-gilt-bronze-quotbouillottequot-lamp-from-the-late-17th-century-louis-xvi-period.h.html" target="_blank" rel="noopener">Large gilt-bronze bouillotte lamp, Louis XVI period — late 18th century</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2110,7 +2112,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/197796306859" data-rel="4" data-found="1791130500" data-listed="1761170400">
+  <article class="card" data-key="https://www.ebay.fr/itm/197796306859" data-like="https://www.ebay.com/itm/197796306859 https://www.ebay.com/itm/198746055431" data-rel="4" data-found="1791130500" data-listed="1761170400">
     <div class="photo"><img src="images/5406388084d1.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/197796306859" target="_blank" rel="noopener">Two-light bouillotte lamp, Louis XVI, gilded bronze, openwork — late 19th century</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2128,7 +2130,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/377593654744" data-rel="1" data-found="1791130500" data-listed="1792792800">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/377593654744" data-like="https://www.ebay.com/itm/377593654744" data-rel="1" data-found="1791130500" data-listed="1792792800">
     <div class="photo"><img src="images/0f0018992778.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/377593654744" target="_blank" rel="noopener">Brass two-light bouillotte lamp with pale shade, mid 20th century</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -2146,7 +2148,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/377116273981" data-rel="4" data-found="1788107400" data-listed="1776204000">
+  <article class="card" data-key="https://www.ebay.fr/itm/377116273981" data-like="https://www.ebay.com/itm/377116273981" data-rel="4" data-found="1788107400" data-listed="1776204000">
     <div class="photo"><img src="images/20d7e33d1536.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/377116273981" target="_blank" rel="noopener">Ancienne lampe bouillotte laiton style Empire, col de cygnes, 2 feux, tôle peinte</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2164,7 +2166,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/137559030957" data-rel="3" data-found="1788107400" data-listed="1785189600">
+  <article class="card" data-key="https://www.ebay.fr/itm/137559030957" data-like="https://www.ebay.com/itm/137559030957" data-rel="3" data-found="1788107400" data-listed="1785189600">
     <div class="photo"><img src="images/019cbad42c05.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/137559030957" target="_blank" rel="noopener">Lampe bouillotte ancienne à 2 lumières, abat-jour en tôle verte</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2187,7 +2189,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">classical round side/centre table, single pedestal on splayed feet &nbsp;·&nbsp; 19th - mid 20th century &nbsp;·&nbsp; living room &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">&quot;Ένα κλασσικό στρογγυλό τραπέζι&quot; per the caption — round dark-wood table on a central pedestal, photographed dressed with the old silver objects from Libya, the bouillotte lamp and the hammered vase, at the left of the living room by the window.</p>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/117579292414" data-rel="4" data-found="1798574400" data-listed="1797980400">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/117579292414" data-like="https://www.ebay.com/itm/117579292414" data-rel="4" data-found="1798574400" data-listed="1797980400">
     <div class="photo"><img src="images/9808e07ae641.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/117579292414" target="_blank" rel="noopener">Victorian mahogany circular pedestal tilt-top table, c. 1860 — 121 cm</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2205,7 +2207,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/940077998932" data-rel="1" data-found="1794839100" data-listed="1794178800">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/940077998932" data-like="https://www.ebay.com/itm/940077998932" data-rel="1" data-found="1794839100" data-listed="1794178800">
     <div class="photo"><img src="images/4989a0759d00.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/940077998932" target="_blank" rel="noopener">Victorian burr walnut round centre table, carved pedestal — c. 1870</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -2223,7 +2225,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/377587952110" data-rel="3" data-found="1794839100" data-listed="1792533600">
+  <article class="card" data-key="https://www.ebay.fr/itm/377587952110" data-like="https://www.ebay.com/itm/377587952110" data-rel="3" data-found="1794839100" data-listed="1792533600">
     <div class="photo"><img src="images/c8547285e806.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/377587952110" target="_blank" rel="noopener">Guéridon ancien rond en acajou, pied central tripode — XIXe siècle</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2241,7 +2243,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/298697134219" data-rel="1" data-found="1791130500" data-listed="1790028000">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/298697134219" data-like="https://www.ebay.com/itm/298697134219" data-rel="1" data-found="1791130500" data-listed="1790028000">
     <div class="photo"><img src="images/33e6600bf5b2.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/298697134219" target="_blank" rel="noopener">Antique round table, walnut, baluster pedestal — Italy, 19th century</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -2259,7 +2261,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/256615983747" data-rel="3" data-found="1791130500" data-listed="1724536800">
+  <article class="card" data-key="https://www.ebay.fr/itm/256615983747" data-like="https://www.ebay.com/itm/256615983747" data-rel="3" data-found="1791130500" data-listed="1724536800">
     <div class="photo"><img src="images/b540f3da155c.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/256615983747" target="_blank" rel="noopener">Grand guéridon ancien, époque Empire, acajou — XIXe siècle</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2277,7 +2279,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/256887478770" data-rel="3" data-found="1791130500" data-listed="1744149600">
+  <article class="card" data-key="https://www.ebay.fr/itm/256887478770" data-like="https://www.ebay.com/itm/256887478770" data-rel="3" data-found="1791130500" data-listed="1744149600">
     <div class="photo"><img src="images/c48b95006f90.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/256887478770" target="_blank" rel="noopener">Ancienne table ronde en bois de racine et acajou — Espagne, 19e–20e siècle</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2300,7 +2302,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">fall-front or slant-front secretaire, old family piece &nbsp;·&nbsp; 19th - early 20th century &nbsp;·&nbsp; bedroom &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">The magazine caption places &quot;ΤΟ ΠΑΛΙΟ ΟΙΚΟΓΕΝΕΙΑΚΟ ΣΕΚΡΕΤΑΙΡ&quot; in the bedroom with the rocking armchair. Not clearly visible in the scans we have — form (fall-front vs bureau) and wood need the family&#x27;s memory or another photo.</p>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/307343817642" data-rel="3" data-found="1798574400" data-listed="1797634800">
+  <article class="card" data-key="https://www.ebay.fr/itm/307343817642" data-like="https://www.ebay.com/itm/307343817642" data-rel="3" data-found="1798574400" data-listed="1797634800">
     <div class="photo"><img src="images/6ba1f320b404.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/307343817642" target="_blank" rel="noopener">Secrétaire à abattant Empire / Restauration, ronce de noyer et marbre, 135 × 90 cm</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2318,7 +2320,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/900027091104" data-rel="3" data-found="1794839100" data-listed="1792447200">
+  <article class="card" data-key="https://www.ebay.fr/itm/900027091104" data-like="https://www.ebay.com/itm/900027091104" data-rel="3" data-found="1794839100" data-listed="1792447200">
     <div class="photo"><img src="images/fb08e59f7b1c.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/900027091104" target="_blank" rel="noopener">Secrétaire Charles X, noyer et cuir — Italie, XIXe siècle</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2336,7 +2338,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/267838346290" data-rel="3" data-found="1794839100" data-listed="1794178800">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/267838346290" data-like="https://www.ebay.com/itm/267838346290" data-rel="3" data-found="1794839100" data-listed="1794178800">
     <div class="photo"><img src="images/0a343ac94ea6.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/267838346290" target="_blank" rel="noopener">Early 19th-century mahogany writing bureau, fitted interior, four drawers</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2354,7 +2356,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.fr/itm/127925183574" data-rel="3" data-found="1791130500" data-listed="1781560800">
+  <article class="card" data-key="https://www.ebay.fr/itm/127925183574" data-like="https://www.ebay.com/itm/127925183574" data-rel="3" data-found="1791130500" data-listed="1781560800">
     <div class="photo"><img src="images/535180ec73d2.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.fr/itm/127925183574" target="_blank" rel="noopener">Secrétaire ancien, Empire, noyer et bronze — Italie, XIXe siècle</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2372,7 +2374,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.it/itm/187113196745" data-rel="3" data-found="1791130500" data-listed="1743717600">
+  <article class="card" data-key="https://www.ebay.it/itm/187113196745" data-like="https://www.ebay.com/itm/187113196745" data-rel="3" data-found="1791130500" data-listed="1743717600">
     <div class="photo"><img src="images/10a88c18630d.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.it/itm/187113196745" target="_blank" rel="noopener">Antique secretary, Historicism / Gründerzeit, c. 1900 — walnut veneer</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2395,7 +2397,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">old rocking armchair — bentwood (Thonet-type) or caned, per the era of the house &nbsp;·&nbsp; late 19th - mid 20th century &nbsp;·&nbsp; bedroom &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">The bedroom&#x27;s rocking armchair, named in the caption alongside the family secretaire (&quot;ΤΗΝ ΚΟΥΝΙΣΤΗ ΠΟΛΥΘΡΟΝΑ&quot;). Not clearly visible in the scans — most Greek houses of this era had bentwood Thonet-style rockers; confirm form with the family.</p>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/168714054965" data-rel="4" data-found="1798574400" data-listed="1790114400">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/168714054965" data-like="https://www.ebay.com/itm/168714054965" data-rel="4" data-found="1798574400" data-listed="1790114400">
     <div class="photo"><img src="images/e09f70bfb2bd.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/168714054965" target="_blank" rel="noopener">Antique Edwardian bentwood and cane rocking armchair, Thonet style</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2413,7 +2415,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/820080534074" data-rel="3" data-found="1798574400" data-listed="1788386400">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/820080534074" data-like="https://www.ebay.com/itm/820080534074" data-rel="3" data-found="1798574400" data-listed="1788386400">
     <div class="photo"><img src="images/0d7ffb9d4262.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/820080534074" target="_blank" rel="noopener">Thonet bentwood rocking chair, 19th century, cane seat and back</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2431,7 +2433,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/267836277063" data-rel="4" data-found="1794839100" data-listed="1794006000">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/267836277063" data-like="https://www.ebay.com/itm/267836277063" data-rel="4" data-found="1794839100" data-listed="1794006000">
     <div class="photo"><img src="images/bdbb87815361.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/267836277063" target="_blank" rel="noopener">Thonet bentwood rocking chair, ebonised, woven seat and back — c. 1880</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2449,7 +2451,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/206693096917" data-rel="1" data-found="1794839100" data-listed="1794351600">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/206693096917" data-like="https://www.ebay.com/itm/206693096917" data-rel="1" data-found="1794839100" data-listed="1794351600">
     <div class="photo"><img src="images/ef80d87489bb.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/206693096917" target="_blank" rel="noopener">Antique bentwood rocking chair, cane seat and back, Thonet style — c. 1900</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -2467,7 +2469,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/168648719877" data-rel="4" data-found="1788107400" data-listed="1787954400">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/168648719877" data-like="https://www.ebay.com/itm/168648719877" data-rel="4" data-found="1788107400" data-listed="1787954400">
     <div class="photo"><img src="images/7b382f4596e8.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/168648719877" target="_blank" rel="noopener">Antique Bentwood Rocking Chair Thonet Cane Chair</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2485,7 +2487,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.com/itm/278232225179" data-rel="1" data-found="1788107400" data-listed="1785362400">
+  <article class="card" data-key="https://www.ebay.com/itm/278232225179" data-like="https://www.ebay.com/itm/278232225179" data-rel="1" data-found="1788107400" data-listed="1785362400">
     <div class="photo"><img src="images/1e83340f2c15.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.com/itm/278232225179" target="_blank" rel="noopener">Original Signed THONET Bentwood Cane Rocking Chair Antique Vienna Rocker</a><span class="tag rejected">Rejected</span><span class="tag mine" hidden></span></h3>
@@ -2508,7 +2510,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">Epirus (Pogoni) folk costume — sleeveless white wool sigouni with black felt trim &nbsp;·&nbsp; 19th - early 20th century &nbsp;·&nbsp; displayed in the living room &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">Traditional sigouni (sleeveless overcoat) from Pogoni, Epirus, displayed on a stand with silver coin necklaces (γιορντάνια), per the detail photo and caption &quot;ΤΟ ΠΩΓΩΝΙΣΙΟ ΣΙΓΚΟΥΝΙ&quot;. White wool body, dark trim at the collar and front edges, embroidered borders.</p>
 
-  <article class="card" data-key="https://vendora.gr/items/opxe4o/palio-paradosiako-sigkouni-metachirismeno-me-liges-fthores.html" data-rel="4" data-found="1787176800" data-listed="1784498400">
+  <article class="card" data-key="https://vendora.gr/items/opxe4o/palio-paradosiako-sigkouni-metachirismeno-me-liges-fthores.html" data-like="https://vendora.gr/items/opxe4o/palio-paradosiako-sigkouni-metachirismeno-me-liges-fthores.html" data-rel="4" data-found="1787176800" data-listed="1784498400">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/opxe4o/palio-paradosiako-sigkouni-metachirismeno-me-liges-fthores.html" target="_blank" rel="noopener">Παλιό παραδοσιακό σιγκούνι, μεταχειρισμένο με λίγες φθορές</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2526,7 +2528,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://vendora.gr/items/zje5py3/paradosiaki-zagorisia-foresia-san-kenourgio-me-vitrina.html" data-rel="1" data-found="1787176800" data-listed="0">
+  <article class="card" data-key="https://vendora.gr/items/zje5py3/paradosiaki-zagorisia-foresia-san-kenourgio-me-vitrina.html" data-like="https://vendora.gr/items/zje5py3/paradosiaki-zagorisia-foresia-san-kenourgio-me-vitrina.html" data-rel="1" data-found="1787176800" data-listed="0">
     <div class="photo">no photo</div>
     <div class="body">
       <h3><a href="https://vendora.gr/items/zje5py3/paradosiaki-zagorisia-foresia-san-kenourgio-me-vitrina.html" target="_blank" rel="noopener">Παραδοσιακή Ζαγορίσια φορεσιά, σαν καινούργια, με βιτρίνα</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -2549,7 +2551,7 @@ section.item { scroll-margin-top: 14px; }
   <p class="item-meta">North African / Ottoman-Libyan silver — hammered and engraved trays, lidded boxes, censers &nbsp;·&nbsp; 19th - early 20th century &nbsp;·&nbsp; living room (dressed the round pedestal table) &nbsp;·&nbsp; status: searching</p>
   <p class="item-desc">The round table was dressed with &quot;ΠΑΛΙΑ ΑΣΗΜΕΝΙΑ ΑΝΤΙΚΕΙΜΕΝΑ ΑΠΟ ΤΗ ΛΙΒΥΗ&quot; — old Libyan silver: visible in the close-up are an engraved lidded box/ censer, napkin-ring-like bands, cuffs/bracelets and small vessels on an embroidered runner, plus a large hammered vase.</p>
 
-  <article class="card" data-key="https://www.ebay.com/itm/168872625909" data-rel="3" data-found="1798574400" data-listed="1795042800">
+  <article class="card" data-key="https://www.ebay.com/itm/168872625909" data-like="https://www.ebay.com/itm/168872625909" data-rel="3" data-found="1798574400" data-listed="1795042800">
     <div class="photo"><img src="images/f55eaf19aafb.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.com/itm/168872625909" target="_blank" rel="noopener">Antique Libyan / North African silver rose-water sprinkler, engraved, hallmarked</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2567,7 +2569,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/336889990001" data-rel="1" data-found="1794839100" data-listed="1794265200">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/336889990001" data-like="https://www.ebay.com/itm/336889990001" data-rel="1" data-found="1794839100" data-listed="1794265200">
     <div class="photo"><img src="images/80fe0e70bff8.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/336889990001" target="_blank" rel="noopener">Berber silver cuff &quot;Swar&quot;, 800 silver — Tripoli, Kingdom of Libya, 1951-69</a><span class="tag ended">No longer listed</span><span class="tag mine" hidden></span></h3>
@@ -2585,7 +2587,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.co.uk/itm/198893766592" data-rel="3" data-found="1794839100" data-listed="1798239600">
+  <article class="card" data-key="https://www.ebay.co.uk/itm/198893766592" data-like="https://www.ebay.com/itm/198893766592 https://www.ebay.com/itm/198794751482" data-rel="3" data-found="1794839100" data-listed="1798239600">
     <div class="photo"><img src="images/5445b853304f.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.co.uk/itm/198893766592" target="_blank" rel="noopener">Libyan Berber/Bedouin silver temporal ring, Tripoli hallmark — c. 1880</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2603,7 +2605,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.proantic.com/en/1846342-art-deco-silver-box-by-scuola-orafo-guido-angelini-tripoli-1935.html" data-rel="5" data-found="1794839100" data-listed="0">
+  <article class="card" data-key="https://www.proantic.com/en/1846342-art-deco-silver-box-by-scuola-orafo-guido-angelini-tripoli-1935.html" data-like="https://www.proantic.com/en/1846342-art-deco-silver-box-by-scuola-orafo-guido-angelini-tripoli-1935.html" data-rel="5" data-found="1794839100" data-listed="0">
     <div class="photo"><img src="images/8eee11ffc07a.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.proantic.com/en/1846342-art-deco-silver-box-by-scuola-orafo-guido-angelini-tripoli-1935.html" target="_blank" rel="noopener">Silver box by Guido Angelini, Scuola Orafi — Tripoli, 1935</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2621,7 +2623,7 @@ section.item { scroll-margin-top: 14px; }
     </div>
   </article>
 
-  <article class="card" data-key="https://www.ebay.com/itm/117458136050" data-rel="3" data-found="1794839100" data-listed="1791583200">
+  <article class="card" data-key="https://www.ebay.com/itm/117458136050" data-like="https://www.ebay.com/itm/117458136050" data-rel="3" data-found="1794839100" data-listed="1791583200">
     <div class="photo"><img src="images/2717f0aa1228.jpg" alt=""></div>
     <div class="body">
       <h3><a href="https://www.ebay.com/itm/117458136050" target="_blank" rel="noopener">Ottoman silver incense burner (buhurdan) — late 19th / early 20th century</a><span class="tag candidate">Candidate</span><span class="tag mine" hidden></span></h3>
@@ -2640,9 +2642,103 @@ section.item { scroll-margin-top: 14px; }
   </article>
 </section>
 <footer>Listings link to the original marketplaces; prices and availability change there, not here.
-Likes, removals and bought / in-process marks are saved in this browser only.</footer>
+Likes are shared by everyone who opens this site, and the next search looks for more like them.
+Removals and bought / in-process marks are saved in this browser only.</footer>
 </div>
-<script>
+<script>// Shared likes, put inline into both pages by the builders. One list for everyone, on every
+// copy of the site; this browser only keeps the last list it saw (so hearts show at once and
+// without a connection) and the changes that have not reached the server yet.
+var Likes = (function () {
+  'use strict';
+  var API = 'https://thelosthouse.org/api/likes';
+  var listeners = [], busy = false, again = false, failed = false, retry = 0;
+
+  function load(key, fallback) {
+    try { var v = JSON.parse(localStorage.getItem(key)); return v === null ? fallback : v; }
+    catch (e) { return fallback; }
+  }
+  function save(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {} }
+
+  // Same rule as finder.listings.listing_key: eBay links differ per search, the item number does not.
+  function keyOf(url) {
+    var m = /^https?:\/\/(?:[^\/]+\.)?ebay\.[^\/]+\/itm\/(?:[^\/?#]+\/)?(\d+)/.exec(url);
+    return m ? 'https://www.ebay.com/itm/' + m[1] : url.split('#')[0];
+  }
+
+  var shared = new Set(load('lhf-shared-likes', []));
+  var waiting = load('lhf-waiting-likes', {});
+
+  // Likes from before they were shared lived in this browser only: hand them in once.
+  if (!load('lhf-likes-handed-in', false)) {
+    load('lhf-likes', []).forEach(function (url) { waiting[keyOf(String(url))] = true; });
+    save('lhf-waiting-likes', waiting);
+    save('lhf-likes-handed-in', true);
+  }
+
+  function has(keys) {
+    // A relisted find has more than one key; it is liked when any of them is.
+    return keys.some(function (k) { return k in waiting ? waiting[k] : shared.has(k); });
+  }
+
+  function unsaved() { return failed && Object.keys(waiting).length > 0; }
+
+  function changed() { listeners.forEach(function (fn) { fn(); }); }
+
+  function sync() {
+    if (busy) { again = true; return; }
+    busy = true; again = false;
+    var sent = Object.assign({}, waiting);
+    var options = { cache: 'no-store' };
+    if (Object.keys(sent).length) {
+      options.method = 'POST';
+      options.headers = { 'Content-Type': 'application/json' };
+      options.body = JSON.stringify({ changes: sent });
+      // Still sent when the page is closed right after the tap (browsers allow this up to 64 KB).
+      options.keepalive = options.body.length < 60000;
+    }
+    fetch(API, options).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (data) {
+      shared = new Set(data.likes.map(function (l) { return l.key; }));
+      Object.keys(sent).forEach(function (k) { if (waiting[k] === sent[k]) delete waiting[k]; });
+      save('lhf-shared-likes', Array.from(shared));
+      save('lhf-waiting-likes', waiting);
+      failed = false;
+    }).catch(function () { failed = true; }).then(function () {
+      busy = false;
+      changed();
+      if (again) sync();
+      else if (unsaved()) { clearTimeout(retry); retry = setTimeout(sync, 30000); }
+    });
+  }
+
+  function toggle(keys) {
+    if (has(keys)) keys.forEach(function (k) { waiting[k] = false; });
+    else waiting[keys[0]] = true;
+    save('lhf-waiting-likes', waiting);
+    changed();
+    sync();
+  }
+
+  function paint(button, on) {
+    button.classList.toggle('on', on);
+    button.setAttribute('aria-pressed', on);
+    button.innerHTML = on ? '&#9829; Liked' : '&#9825; Like';
+  }
+
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) sync(); });
+  window.addEventListener('online', sync);
+  window.addEventListener('pageshow', function (e) { if (e.persisted) sync(); });
+
+  return {
+    has: has, toggle: toggle, paint: paint, sync: sync,
+    onChange: function (fn) { listeners.push(fn); },
+    unsaved: unsaved,
+    keysOf: function (el) { return el.getAttribute('data-like').split(' '); }
+  };
+})();
+
 (function () {
   'use strict';
   function load(key, fallback) {
@@ -2651,7 +2747,6 @@ Likes, removals and bought / in-process marks are saved in this browser only.</f
   }
   function save(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {} }
 
-  var likes = new Set(load('lhf-likes', []));
   var removed = new Set(load('lhf-removed', []));
   var bought = new Set(load('lhf-bought', []));
   var inproc = new Set(load('lhf-inproc', []));
@@ -2660,13 +2755,12 @@ Likes, removals and bought / in-process marks are saved in this browser only.</f
 
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card[data-key]'));
 
+  function liked(card) { return Likes.has(Likes.keysOf(card)); }
+
   function renderCard(card) {
     var key = card.getAttribute('data-key');
-    var likeBtn = card.querySelector('.actions .like');
     var delBtn = card.querySelector('.actions .del');
-    var liked = likes.has(key);
-    likeBtn.classList.toggle('on', liked);
-    likeBtn.innerHTML = liked ? '&#9829; Liked' : '&#9825; Like';
+    Likes.paint(card.querySelector('.actions .like'), liked(card));
     var buyBtn = card.querySelector('.actions .buy');
     var progBtn = card.querySelector('.actions .prog');
     buyBtn.classList.toggle('on', bought.has(key));
@@ -2684,12 +2778,11 @@ Likes, removals and bought / in-process marks are saved in this browser only.</f
   }
 
   function sortKey(card) {
-    var key = card.getAttribute('data-key');
     var rel = parseInt(card.getAttribute('data-rel'), 10) || 0;
     var found = parseInt(card.getAttribute('data-found'), 10) || 0;
     var listed = parseInt(card.getAttribute('data-listed'), 10) || 0;
     if (sortMode === 'newest') return [found || listed, rel];
-    if (sortMode === 'liked') return [likes.has(key) ? 1 : 0, rel, found];
+    if (sortMode === 'liked') return [liked(card) ? 1 : 0, rel, found];
     return [rel, found];
   }
 
@@ -2731,14 +2824,13 @@ Likes, removals and bought / in-process marks are saved in this browser only.</f
     document.getElementById('hidden-count').textContent = removed.size;
     document.getElementById('toggle-hidden').classList.toggle('on', showRemoved);
     document.body.classList.toggle('show-hidden', showRemoved);
+    document.getElementById('unsaved').hidden = !Likes.unsaved();
   }
 
   cards.forEach(function (card) {
     var key = card.getAttribute('data-key');
     card.querySelector('.actions .like').addEventListener('click', function () {
-      likes.has(key) ? likes.delete(key) : likes.add(key);
-      save('lhf-likes', Array.from(likes));
-      apply();
+      Likes.toggle(Likes.keysOf(card));
     });
     card.querySelector('.actions .buy').addEventListener('click', function () {
       if (bought.has(key)) { bought.delete(key); }
@@ -2794,7 +2886,9 @@ Likes, removals and bought / in-process marks are saved in this browser only.</f
     });
   }
 
+  Likes.onChange(apply);
   apply();
+  Likes.sync();
 })();
 </script>
 </body>
